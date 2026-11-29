@@ -10,6 +10,7 @@
           "#1C3557"
         ],
         "finish": "brushedMetal",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/sapphire_reserve_card_Halo.png",
         "orientation": "horizontal",
         "pattern": "lines",
         "text": "#E8EEF5"
@@ -329,6 +330,7 @@
           "#2C6BC4"
         ],
         "finish": "brushedMetal",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/sapphire-preferredcard2026.png",
         "orientation": "horizontal",
         "pattern": "lines",
         "text": "#F3F7FC"
@@ -336,7 +338,7 @@
       "baseMultiplier": 1.0,
       "credits": [
         {
-          "amount": 50,
+          "amount": 100,
           "cadence": "annual",
           "categories": [
             "hotels"
@@ -346,7 +348,18 @@
           "earnsPointsOnCreditedPortion": true,
           "enrollmentRequired": false,
           "id": "hotel",
-          "name": "$50 Chase Travel hotel credit",
+          "name": "$100 Chase Travel hotel credit",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
           "resetBasis": "cardmemberYear"
         }
       ],
@@ -398,6 +411,36 @@
         },
         {
           "categories": [
+            "evCharging",
+            "gas"
+          ],
+          "channel": "any",
+          "id": "gas-ev",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "any",
+          "conditionNote": "Vacation homes from top brands.",
+          "id": "vacation-homes",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "rideshare"
+          ],
+          "channel": "any",
+          "endsOn": "2027-09-30",
+          "id": "lyft",
+          "merchants": [
+            "lyft"
+          ],
+          "multiplier": 5
+        },
+        {
+          "categories": [
             "airfare",
             "carRental",
             "cruises",
@@ -417,6 +460,7 @@
       "id": "chase-sapphire-preferred",
       "issuerID": "chase",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Chase Sapphire Preferred",
       "network": "visa",
       "perks": [],
@@ -443,14 +487,16 @@
         }
       ],
       "shortName": "Sapphire Preferred",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred"
+      ],
       "status": "available",
       "tags": [
         "travel",
         "transferable",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -462,6 +508,7 @@
           "#6FB8F0"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/freedom_unlimited_card_alt.png",
         "orientation": "horizontal",
         "pattern": "diagonal",
         "text": "#FFFFFF"
@@ -508,6 +555,7 @@
       "id": "chase-freedom-unlimited",
       "issuerID": "chase",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Chase Freedom Unlimited",
       "network": "visa",
       "perks": [],
@@ -523,14 +571,16 @@
         }
       ],
       "shortName": "Freedom Unlimited",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited"
+      ],
       "status": "available",
       "summary": "Points become fully transferable when paired with a Sapphire or Ink Preferred.",
       "tags": [
         "no annual fee",
         "everyday"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -542,6 +592,7 @@
           "#39A0E0"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/freedom_flex_card.png",
         "orientation": "horizontal",
         "pattern": "waves",
         "text": "#FFFFFF"
@@ -557,7 +608,7 @@
             "everythingElse"
           ],
           "channel": "any",
-          "conditionNote": "5x on quarterly categories you activate, up to $1,500 a quarter.",
+          "conditionNote": "5x on quarterly categories you activate, up to $1,500 combined a quarter.",
           "id": "rotating",
           "multiplier": 5
         },
@@ -594,10 +645,11 @@
         }
       ],
       "firstYearFeeWaived": false,
-      "foreignTransactionFee": 3,
+      "foreignTransactionFee": 0.0,
       "id": "chase-freedom-flex",
       "issuerID": "chase",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Chase Freedom Flex",
       "network": "mastercard",
       "perks": [],
@@ -614,13 +666,17 @@
         }
       ],
       "shortName": "Freedom Flex",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+        "https://media.chase.com/news/chase-freedom-flex-more-travel-value"
+      ],
       "status": "available",
       "tags": [
         "no annual fee",
-        "rotating categories"
+        "rotating categories",
+        "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 95,
@@ -632,6 +688,7 @@
           "#2A2F38"
         ],
         "finish": "brushedMetal",
+        "imageURL": "https://creditcards.chase.com/K-Ink_ECMv3/images/chase_ink_biz_pref_card_2x.png",
         "orientation": "horizontal",
         "pattern": "lines",
         "text": "#E4E8EE"
@@ -649,8 +706,10 @@
           "categories": [
             "airfare",
             "carRental",
+            "cruises",
             "hotels",
             "internetCable",
+            "parkingTolls",
             "phone",
             "rideshare",
             "transit",
@@ -659,21 +718,18 @@
           "channel": "any",
           "id": "biz-3x",
           "multiplier": 3,
-          "note": "Also shipping and social or search ads."
+          "note": "Also shipping and social media or search ads. $150,000 combined each account year."
         },
         {
           "categories": [
-            "airfare",
-            "carRental",
-            "cruises",
-            "hotels",
-            "parkingTolls",
-            "rideshare",
-            "transit",
-            "travelOther"
+            "rideshare"
           ],
-          "channel": "issuerPortal",
-          "id": "chase-travel",
+          "channel": "any",
+          "endsOn": "2027-09-30",
+          "id": "lyft",
+          "merchants": [
+            "lyft"
+          ],
           "multiplier": 5
         }
       ],
@@ -682,6 +738,7 @@
       "id": "chase-ink-preferred",
       "issuerID": "chase",
       "kind": "business",
+      "lastVerified": "2026-11-29",
       "name": "Ink Business Preferred",
       "network": "visa",
       "perks": [],
@@ -698,14 +755,16 @@
         }
       ],
       "shortName": "Ink Preferred",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/business-credit-cards/ink/business-preferred"
+      ],
       "status": "available",
       "tags": [
         "business",
         "transferable",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -717,6 +776,7 @@
           "#1FA3A3"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.chase.com/K-Ink_ECMv3/images/chase_ink_biz_cash_card_2x.png",
         "orientation": "horizontal",
         "pattern": "grid",
         "text": "#FFFFFF"
@@ -753,18 +813,21 @@
       "id": "chase-ink-cash",
       "issuerID": "chase",
       "kind": "business",
+      "lastVerified": "2026-11-29",
       "name": "Ink Business Cash",
       "network": "visa",
       "perks": [],
       "protections": [],
       "shortName": "Ink Cash",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/business-credit-cards/ink/cash"
+      ],
       "status": "available",
       "tags": [
         "business",
         "no annual fee"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -776,6 +839,7 @@
           "#5CC3D6"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.chase.com/K-Ink_ECMv3/images/chase_ink_biz_ultd_card_2x.png",
         "orientation": "horizontal",
         "pattern": "diagonal",
         "text": "#FFFFFF"
@@ -790,18 +854,21 @@
       "id": "chase-ink-unlimited",
       "issuerID": "chase",
       "kind": "business",
+      "lastVerified": "2026-11-29",
       "name": "Ink Business Unlimited",
       "network": "visa",
       "perks": [],
       "protections": [],
       "shortName": "Ink Unlimited",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/business-credit-cards/ink/unlimited"
+      ],
       "status": "available",
       "tags": [
         "business",
         "no annual fee"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 150,
@@ -813,6 +880,7 @@
           "#1E5BC6"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_explorer_new_card.png",
         "orientation": "horizontal",
         "pattern": "waves",
         "text": "#FFFFFF"
@@ -820,17 +888,72 @@
       "baseMultiplier": 1.0,
       "credits": [
         {
-          "amount": 50,
-          "cadence": "semiannual",
+          "amount": 100,
+          "cadence": "annual",
           "defaultValuePercent": 0.3,
           "earnsPointsOnCreditedPortion": true,
           "enrollmentRequired": false,
-          "id": "hotel",
+          "id": "united-hotels",
           "merchants": [
-            "renowned-hotels"
+            "united-hotels"
           ],
-          "name": "Renowned Hotels credit",
+          "name": "United Hotels credit",
+          "note": "$50 off each of your first two prepaid United Hotels stays each account year.",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 5,
+          "cadence": "monthly",
+          "categories": [
+            "rideshare"
+          ],
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "rideshare",
+          "name": "Rideshare credit",
           "resetBasis": "calendar"
+        },
+        {
+          "amount": 10,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.35,
+          "earnsPointsOnCreditedPortion": true,
+          "endsOn": "2027-12-31",
+          "enrollmentRequired": false,
+          "id": "instacart",
+          "merchants": [
+            "instacart"
+          ],
+          "name": "Instacart credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 100,
+          "cadence": "annual",
+          "defaultValuePercent": 0.1,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "jsx",
+          "merchants": [
+            "jsx"
+          ],
+          "name": "JSX credit",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 50,
+          "cadence": "annual",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "avis",
+          "merchants": [
+            "avis"
+          ],
+          "name": "Avis or Budget credit",
+          "note": "$25 in United TravelBank cash for each of two rentals.",
+          "resetBasis": "cardmemberYear"
         },
         {
           "amount": 120,
@@ -856,7 +979,8 @@
           "merchants": [
             "united"
           ],
-          "multiplier": 2
+          "multiplier": 3,
+          "note": "9x total on United flights with MileagePlus earning."
         },
         {
           "categories": [
@@ -880,6 +1004,7 @@
       "id": "chase-united-explorer",
       "issuerID": "chase",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "United Explorer Card",
       "network": "visa",
       "perks": [
@@ -907,13 +1032,15 @@
         }
       ],
       "shortName": "United Explorer",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/travel-credit-cards/united/united-explorer"
+      ],
       "status": "available",
       "tags": [
         "airline",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 350,
@@ -925,6 +1052,7 @@
           "#6E7F96"
         ],
         "finish": "brushedMetal",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_quest_new_card.png",
         "orientation": "horizontal",
         "pattern": "lines",
         "text": "#F2F6FA"
@@ -1164,6 +1292,7 @@
           "#2A3445"
         ],
         "finish": "polishedMetal",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_club_new_infinite_card.png",
         "orientation": "horizontal",
         "pattern": "none",
         "text": "#E6ECF4"
@@ -1200,6 +1329,47 @@
           "resetBasis": "calendar"
         },
         {
+          "amount": 20,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.35,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "instacart",
+          "merchants": [
+            "instacart"
+          ],
+          "name": "Instacart credit",
+          "note": "Two $10 credits each month.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 200,
+          "cadence": "annual",
+          "defaultValuePercent": 0.1,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "jsx",
+          "merchants": [
+            "jsx"
+          ],
+          "name": "JSX credit",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 100,
+          "cadence": "annual",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "avis",
+          "merchants": [
+            "avis"
+          ],
+          "name": "Avis or Budget credit",
+          "note": "$50 in United TravelBank cash for each of two rentals.",
+          "resetBasis": "cardmemberYear"
+        },
+        {
           "amount": 120,
           "cadence": "everyFourYears",
           "defaultValuePercent": 0.6,
@@ -1226,7 +1396,19 @@
           "merchants": [
             "united"
           ],
-          "multiplier": 4
+          "multiplier": 5,
+          "note": "11x total on United flights with MileagePlus earning."
+        },
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "any",
+          "id": "renowned",
+          "merchants": [
+            "renowned-hotels"
+          ],
+          "multiplier": 5
         },
         {
           "categories": [
@@ -1257,6 +1439,7 @@
       "id": "chase-united-club",
       "issuerID": "chase",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "United Club Card",
       "network": "visa",
       "perks": [
@@ -1284,14 +1467,17 @@
         }
       ],
       "shortName": "United Club",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+        "https://creditcards.chase.com/no-foreign-transaction-fee-credit-cards"
+      ],
       "status": "available",
       "tags": [
         "airline",
         "premium",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 95,
@@ -1303,6 +1489,7 @@
           "#F2F4F6"
         ],
         "finish": "frosted",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/world_of_hyatt_card.png",
         "orientation": "horizontal",
         "pattern": "topography",
         "text": "#1F2A44"
@@ -1362,6 +1549,7 @@
       "id": "chase-world-of-hyatt",
       "issuerID": "chase",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "World of Hyatt Credit Card",
       "network": "visa",
       "perks": [
@@ -1378,16 +1566,18 @@
       ],
       "protections": [],
       "shortName": "Hyatt Card",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
+      ],
       "status": "available",
       "tags": [
         "hotel",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
-      "annualFee": 99,
+      "annualFee": 150,
       "art": {
         "accent": "#F37021",
         "colors": [
@@ -1396,6 +1586,7 @@
           "#30475C"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/ihgpremiercardart2026.png",
         "orientation": "horizontal",
         "pattern": "none",
         "text": "#FFFFFF"
@@ -1403,8 +1594,8 @@
       "baseMultiplier": 3,
       "credits": [
         {
-          "amount": 50,
-          "cadence": "annual",
+          "amount": 25,
+          "cadence": "semiannual",
           "defaultValuePercent": 0.6,
           "earnsPointsOnCreditedPortion": true,
           "enrollmentRequired": false,
@@ -1413,6 +1604,48 @@
             "united"
           ],
           "name": "United TravelBank cash",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 100,
+          "cadence": "annual",
+          "categories": [
+            "airfare"
+          ],
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "airline",
+          "name": "Airline credit",
+          "note": "After $250 or more in airline purchases in a calendar year.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 10,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.35,
+          "earnsPointsOnCreditedPortion": true,
+          "endsOn": "2027-12-31",
+          "enrollmentRequired": false,
+          "id": "instacart",
+          "merchants": [
+            "instacart"
+          ],
+          "name": "Instacart credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 25,
+          "cadence": "quarterly",
+          "defaultValuePercent": 0.4,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "food-drink",
+          "merchants": [
+            "ihg"
+          ],
+          "name": "IHG food and drink credit",
+          "note": "On your IHG room bill.",
           "resetBasis": "calendar"
         },
         {
@@ -1443,11 +1676,19 @@
         },
         {
           "categories": [
+            "dining",
+            "gas",
+            "groceries"
+          ],
+          "channel": "any",
+          "id": "everyday",
+          "multiplier": 5
+        },
+        {
+          "categories": [
             "airfare",
             "carRental",
             "cruises",
-            "dining",
-            "gas",
             "hotels",
             "parkingTolls",
             "rideshare",
@@ -1455,7 +1696,18 @@
             "travelOther"
           ],
           "channel": "any",
-          "id": "travel-dining-gas",
+          "endsOn": "2026-12-31",
+          "id": "travel-2026",
+          "multiplier": 5
+        },
+        {
+          "categories": [
+            "airfare",
+            "carRental"
+          ],
+          "channel": "any",
+          "conditionNote": "From Jan 1, 2027: airline tickets bought from the airline, and car rentals.",
+          "id": "air-car",
           "multiplier": 5
         }
       ],
@@ -1464,6 +1716,7 @@
       "id": "chase-ihg-premier",
       "issuerID": "chase",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "IHG One Rewards Premier",
       "network": "mastercard",
       "perks": [
@@ -1485,13 +1738,15 @@
       ],
       "protections": [],
       "shortName": "IHG Premier",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+      ],
       "status": "available",
       "tags": [
         "hotel",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 95,
@@ -1503,6 +1758,7 @@
           "#2A3140"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/marriott-bonvoy-boundless-card.png",
         "orientation": "horizontal",
         "pattern": "none",
         "text": "#F2E9E1"
@@ -1540,6 +1796,7 @@
       "id": "chase-marriott-boundless",
       "issuerID": "chase",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Marriott Bonvoy Boundless",
       "network": "visa",
       "perks": [
@@ -1556,13 +1813,15 @@
       ],
       "protections": [],
       "shortName": "Bonvoy Boundless",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless"
+      ],
       "status": "available",
       "tags": [
         "hotel",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 229,
@@ -1574,6 +1833,7 @@
           "#3D5BC4"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_priority_card-2.png",
         "orientation": "horizontal",
         "pattern": "diagonal",
         "text": "#FFFFFF"
@@ -1581,17 +1841,17 @@
       "baseMultiplier": 1.0,
       "credits": [
         {
-          "amount": 75,
-          "cadence": "annual",
-          "defaultValuePercent": 0.8,
+          "amount": 10,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.35,
           "earnsPointsOnCreditedPortion": true,
           "enrollmentRequired": false,
-          "id": "southwest",
+          "id": "instacart",
           "merchants": [
-            "southwest"
+            "instacart"
           ],
-          "name": "Southwest travel credit",
-          "resetBasis": "cardmemberYear"
+          "name": "Instacart credit",
+          "resetBasis": "calendar"
         }
       ],
       "currencyID": "southwest",
@@ -1606,18 +1866,28 @@
           "merchants": [
             "southwest"
           ],
-          "multiplier": 3
+          "multiplier": 4
         },
         {
           "categories": [
-            "internetCable",
-            "phone",
-            "rideshare",
-            "streaming"
+            "dining",
+            "gas"
           ],
           "channel": "any",
-          "id": "everyday",
+          "id": "gas-dining",
           "multiplier": 2
+        },
+        {
+          "categories": [
+            "rideshare"
+          ],
+          "channel": "any",
+          "endsOn": "2027-12-31",
+          "id": "lyft",
+          "merchants": [
+            "lyft"
+          ],
+          "multiplier": 5
         }
       ],
       "firstYearFeeWaived": false,
@@ -1625,6 +1895,7 @@
       "id": "chase-southwest-priority",
       "issuerID": "chase",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Southwest Rapid Rewards Priority",
       "network": "visa",
       "perks": [
@@ -1632,17 +1903,24 @@
           "id": "anniversary",
           "name": "7,500 points each anniversary",
           "symbol": "gift.fill"
+        },
+        {
+          "id": "inflight",
+          "name": "25% back on inflight drinks and Wi-Fi",
+          "symbol": "cup.and.saucer.fill"
         }
       ],
       "protections": [],
       "shortName": "Southwest Priority",
-      "sources": [],
+      "sources": [
+        "https://creditcards.chase.com/travel-credit-cards/southwest/priority"
+      ],
       "status": "available",
       "tags": [
         "airline",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 895,
@@ -2033,10 +2311,29 @@
         },
         {
           "categories": [
+            "airfare"
+          ],
+          "channel": "issuerPortal",
+          "id": "flights-portal",
+          "multiplier": 3
+        },
+        {
+          "categories": [
             "hotels"
           ],
           "channel": "issuerPortal",
+          "conditionNote": "Prepaid hotels on AmexTravel.com.",
           "id": "hotels-portal",
+          "multiplier": 5
+        },
+        {
+          "categories": [
+            "carRental",
+            "cruises"
+          ],
+          "channel": "issuerPortal",
+          "conditionNote": "Prepaid car rentals and cruises on AmexTravel.com.",
+          "id": "cars-cruises-portal",
           "multiplier": 2
         }
       ],
@@ -2045,6 +2342,7 @@
       "id": "amex-gold",
       "issuerID": "amex",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "American Express Gold Card",
       "network": "amex",
       "perks": [],
@@ -2060,7 +2358,9 @@
         }
       ],
       "shortName": "Amex Gold",
-      "sources": [],
+      "sources": [
+        "https://www.americanexpress.com/us/credit-cards/card/gold-card/"
+      ],
       "status": "available",
       "tags": [
         "dining",
@@ -2068,7 +2368,7 @@
         "transferable",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 95,
@@ -2087,7 +2387,7 @@
       "baseMultiplier": 1.0,
       "credits": [
         {
-          "amount": 7,
+          "amount": 10,
           "cadence": "monthly",
           "defaultValuePercent": 0.5,
           "earnsPointsOnCreditedPortion": true,
@@ -2096,7 +2396,8 @@
           "merchants": [
             "disney-plus"
           ],
-          "name": "Disney bundle credit",
+          "name": "Disney streaming credit",
+          "note": "Disney+, Hulu or ESPN, including bundles.",
           "resetBasis": "calendar"
         }
       ],
@@ -2140,18 +2441,21 @@
       "id": "amex-blue-cash-preferred",
       "issuerID": "amex",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Blue Cash Preferred Card",
       "network": "amex",
       "perks": [],
       "protections": [],
       "shortName": "Blue Cash Preferred",
-      "sources": [],
+      "sources": [
+        "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/"
+      ],
       "status": "available",
       "tags": [
         "cash back",
         "groceries"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -2168,7 +2472,22 @@
         "text": "#FFFFFF"
       },
       "baseMultiplier": 1.0,
-      "credits": [],
+      "credits": [
+        {
+          "amount": 7,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "disney",
+          "merchants": [
+            "disney-plus"
+          ],
+          "name": "Disney streaming credit",
+          "note": "Disney+, Hulu or ESPN, including bundles.",
+          "resetBasis": "calendar"
+        }
+      ],
       "currencyID": "cash",
       "downgradeOptions": [],
       "earnRules": [
@@ -2205,18 +2524,21 @@
       "id": "amex-blue-cash-everyday",
       "issuerID": "amex",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Blue Cash Everyday Card",
       "network": "amex",
       "perks": [],
       "protections": [],
       "shortName": "Blue Cash Everyday",
-      "sources": [],
+      "sources": [
+        "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday"
+      ],
       "status": "available",
       "tags": [
         "cash back",
         "no annual fee"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -2262,18 +2584,21 @@
       "id": "amex-delta-blue",
       "issuerID": "amex",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Delta SkyMiles Blue",
       "network": "amex",
       "perks": [],
       "protections": [],
       "shortName": "Delta Blue",
-      "sources": [],
+      "sources": [
+        "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/"
+      ],
       "status": "available",
       "tags": [
         "airline",
         "no annual fee"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 150,
@@ -2303,6 +2628,20 @@
           "enrollmentRequired": false,
           "id": "delta-stays",
           "name": "Delta Stays credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 10,
+          "cadence": "monthly",
+          "categories": [
+            "rideshare"
+          ],
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "note": "Starts after the card's first renewal.",
           "resetBasis": "calendar"
         }
       ],
@@ -2344,6 +2683,7 @@
       "id": "amex-delta-gold",
       "issuerID": "amex",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Delta SkyMiles Gold",
       "network": "amex",
       "perks": [
@@ -2355,13 +2695,15 @@
       ],
       "protections": [],
       "shortName": "Delta Gold",
-      "sources": [],
+      "sources": [
+        "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/"
+      ],
       "status": "available",
       "tags": [
         "airline",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 350,
@@ -2418,6 +2760,17 @@
           ],
           "name": "Resy credit",
           "resetBasis": "calendar"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
         }
       ],
       "currencyID": "delta",
@@ -2428,14 +2781,21 @@
       "earnRules": [
         {
           "categories": [
-            "airfare",
-            "hotels"
+            "airfare"
           ],
           "channel": "any",
           "id": "delta",
           "merchants": [
             "delta"
           ],
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "direct",
+          "id": "hotels-direct",
           "multiplier": 3
         },
         {
@@ -2451,6 +2811,7 @@
             "groceries"
           ],
           "channel": "any",
+          "conditionNote": "US supermarkets.",
           "id": "groceries",
           "multiplier": 2
         }
@@ -2460,6 +2821,7 @@
       "id": "amex-delta-platinum",
       "issuerID": "amex",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Delta SkyMiles Platinum",
       "network": "amex",
       "perks": [
@@ -2471,13 +2833,15 @@
       ],
       "protections": [],
       "shortName": "Delta Platinum",
-      "sources": [],
+      "sources": [
+        "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/"
+      ],
       "status": "available",
       "tags": [
         "airline",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 650,
@@ -2534,6 +2898,17 @@
           ],
           "name": "Resy credit",
           "resetBasis": "calendar"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
         }
       ],
       "currencyID": "delta",
@@ -2560,6 +2935,7 @@
       "id": "amex-delta-reserve",
       "issuerID": "amex",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Delta SkyMiles Reserve",
       "network": "amex",
       "perks": [
@@ -2576,14 +2952,16 @@
       ],
       "protections": [],
       "shortName": "Delta Reserve",
-      "sources": [],
+      "sources": [
+        "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/"
+      ],
       "status": "available",
       "tags": [
         "airline",
         "premium",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 150,
@@ -2655,6 +3033,7 @@
       "id": "amex-hilton-surpass",
       "issuerID": "amex",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Hilton Honors American Express Surpass",
       "network": "amex",
       "perks": [
@@ -2666,13 +3045,15 @@
       ],
       "protections": [],
       "shortName": "Hilton Surpass",
-      "sources": [],
+      "sources": [
+        "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/"
+      ],
       "status": "available",
       "tags": [
         "hotel",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -2720,6 +3101,7 @@
       "id": "amex-hilton-honors",
       "issuerID": "amex",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Hilton Honors American Express Card",
       "network": "amex",
       "perks": [
@@ -2731,14 +3113,16 @@
       ],
       "protections": [],
       "shortName": "Hilton Honors",
-      "sources": [],
+      "sources": [
+        "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/"
+      ],
       "status": "available",
       "tags": [
         "hotel",
         "no annual fee",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 595,
@@ -2750,6 +3134,7 @@
           "#262D3D"
         ],
         "finish": "brushedMetal",
+        "imageURL": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-strata-elite-credit-card/citi-strata-elite-credit-card_306x192.webp",
         "orientation": "horizontal",
         "pattern": "lines",
         "text": "#EEF1F6"
@@ -2924,6 +3309,7 @@
           "#1C3966"
         ],
         "finish": "gloss",
+        "imageURL": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-strata-premier-credit-card/citi-strata-premier-credit-card_306x192.webp",
         "orientation": "horizontal",
         "pattern": "lines",
         "text": "#FFFFFF"
@@ -2942,7 +3328,7 @@
           "enrollmentRequired": false,
           "id": "hotel",
           "name": "Annual hotel savings",
-          "note": "$500+ hotel stay on Citi Travel.",
+          "note": "Once a calendar year, off a single stay of $500 or more (before taxes and fees) on Citi Travel.",
           "resetBasis": "calendar"
         }
       ],
@@ -2960,7 +3346,8 @@
           ],
           "channel": "issuerPortal",
           "id": "portal",
-          "multiplier": 10
+          "multiplier": 10,
+          "note": "Hotels, car rentals and attractions on Citi Travel."
         },
         {
           "categories": [
@@ -2981,19 +3368,22 @@
       "id": "citi-strata-premier",
       "issuerID": "citi",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Citi Strata Premier Card",
       "network": "mastercard",
       "perks": [],
       "protections": [],
       "shortName": "Strata Premier",
-      "sources": [],
+      "sources": [
+        "https://www.citi.com/credit-cards/citi-strata-premier-credit-card"
+      ],
       "status": "available",
       "tags": [
         "travel",
         "transferable",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -3005,6 +3395,7 @@
           "#2C8FB0"
         ],
         "finish": "gloss",
+        "imageURL": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-double-cash-credit-card/citi-double-cash-credit-card_306x192.webp",
         "orientation": "horizontal",
         "pattern": "diagonal",
         "text": "#FFFFFF"
@@ -3019,19 +3410,23 @@
       "id": "citi-double-cash",
       "issuerID": "citi",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Citi Double Cash Card",
       "network": "mastercard",
       "perks": [],
       "protections": [],
       "shortName": "Double Cash",
-      "sources": [],
+      "sources": [
+        "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+        "https://www.citi.com/CRD/PDF/CMA/pricingTables/PIT_PID142-DoubleCashADA-2.pdf"
+      ],
       "status": "available",
       "summary": "2% on everything (1% when you buy, 1% when you pay).",
       "tags": [
         "cash back",
         "no annual fee"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -3063,10 +3458,11 @@
             "groceries",
             "homeImprovement",
             "streaming",
-            "transit"
+            "transit",
+            "travelOther"
           ],
           "channel": "any",
-          "conditionNote": "5x only on your top eligible category each billing cycle, up to $500.",
+          "conditionNote": "5x only on your single top eligible category each billing cycle, on up to $500 of spend.",
           "id": "top-category",
           "multiplier": 5
         }
@@ -3076,18 +3472,22 @@
       "id": "citi-custom-cash",
       "issuerID": "citi",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Citi Custom Cash Card",
       "network": "mastercard",
       "perks": [],
       "protections": [],
       "shortName": "Custom Cash",
-      "sources": [],
-      "status": "available",
+      "sources": [
+        "https://www.citi.com/credit-cards/citi-custom-cash-credit-card"
+      ],
+      "status": "closedToNewApplicants",
+      "summary": "Citi stopped taking applications on May 28, 2026. Existing cards keep working.",
       "tags": [
         "cash back",
         "no annual fee"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 99,
@@ -3099,6 +3499,7 @@
           "#9E1B32"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.aa.com/credit-cards/wp-content/uploads/sites/2/2026/08/CardArt-Plat.webp",
         "orientation": "horizontal",
         "pattern": "diagonal",
         "text": "#FFFFFF"
@@ -3189,6 +3590,7 @@
           "#28364A"
         ],
         "finish": "brushedMetal",
+        "imageURL": "https://ecm.capitalone.com/WCM/card/products/venturex-cg-static-card-1000x630-2.png",
         "orientation": "horizontal",
         "pattern": "lines",
         "text": "#E6EDF5"
@@ -3249,6 +3651,18 @@
           ],
           "channel": "issuerPortal",
           "id": "portal-air",
+          "multiplier": 5,
+          "note": "Also vacation rentals on Capital One Travel."
+        },
+        {
+          "categories": [
+            "entertainment"
+          ],
+          "channel": "any",
+          "id": "entertainment",
+          "merchants": [
+            "capitalone-entertainment"
+          ],
           "multiplier": 5
         }
       ],
@@ -3257,6 +3671,7 @@
       "id": "capitalone-venture-x",
       "issuerID": "capitalone",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Capital One Venture X",
       "network": "visa",
       "perks": [
@@ -3289,15 +3704,19 @@
         }
       ],
       "shortName": "Venture X",
-      "sources": [],
+      "sources": [
+        "https://www.capitalone.com/credit-cards/venture-x/",
+        "https://www.capitalone.com/learn-grow/more-than-money/all-about-venture-x/"
+      ],
       "status": "available",
+      "summary": "The $300 travel credit, anniversary miles and Global Entry credit are from Capital One's Sep 2026 explainer, not the product page.",
       "tags": [
         "travel",
         "premium",
         "transferable",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 95,
@@ -3309,6 +3728,7 @@
           "#3C4D66"
         ],
         "finish": "gloss",
+        "imageURL": "https://ecm.capitalone.com/WCM/card/products/venture_cardart_prim_323x203-1/mobile.png",
         "orientation": "horizontal",
         "pattern": "topography",
         "text": "#FFFFFF"
@@ -3339,6 +3759,18 @@
           ],
           "channel": "issuerPortal",
           "id": "portal",
+          "multiplier": 5,
+          "note": "Hotels, vacation rentals and rental cars on Capital One Travel."
+        },
+        {
+          "categories": [
+            "entertainment"
+          ],
+          "channel": "any",
+          "id": "entertainment",
+          "merchants": [
+            "capitalone-entertainment"
+          ],
           "multiplier": 5
         }
       ],
@@ -3347,19 +3779,22 @@
       "id": "capitalone-venture",
       "issuerID": "capitalone",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Capital One Venture",
       "network": "visa",
       "perks": [],
       "protections": [],
       "shortName": "Venture",
-      "sources": [],
+      "sources": [
+        "https://www.capitalone.com/credit-cards/venture/"
+      ],
       "status": "available",
       "tags": [
         "travel",
         "transferable",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -3371,6 +3806,7 @@
           "#D9773E"
         ],
         "finish": "gloss",
+        "imageURL": "https://ecm.capitalone.com/WCM/card/products/new-savor-card-art/mobile.png",
         "orientation": "horizontal",
         "pattern": "waves",
         "text": "#FFFFFF"
@@ -3408,7 +3844,19 @@
           ],
           "channel": "issuerPortal",
           "id": "portal",
-          "multiplier": 5
+          "multiplier": 5,
+          "note": "Hotels, vacation rentals and rental cars on Capital One Travel."
+        },
+        {
+          "categories": [
+            "entertainment"
+          ],
+          "channel": "any",
+          "id": "entertainment",
+          "merchants": [
+            "capitalone-entertainment"
+          ],
+          "multiplier": 8
         }
       ],
       "firstYearFeeWaived": false,
@@ -3416,19 +3864,22 @@
       "id": "capitalone-savor",
       "issuerID": "capitalone",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Capital One Savor",
       "network": "mastercard",
       "perks": [],
       "protections": [],
       "shortName": "Savor",
-      "sources": [],
+      "sources": [
+        "https://www.capitalone.com/credit-cards/savor/"
+      ],
       "status": "available",
       "tags": [
         "cash back",
         "no annual fee",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -3440,6 +3891,7 @@
           "#C7CDD5"
         ],
         "finish": "polishedMetal",
+        "imageURL": "https://ecm.capitalone.com/WCM/card/products/qs_cardart_prim_1290x812.png",
         "orientation": "horizontal",
         "pattern": "none",
         "text": "#1E232A"
@@ -3448,25 +3900,50 @@
       "credits": [],
       "currencyID": "cash",
       "downgradeOptions": [],
-      "earnRules": [],
+      "earnRules": [
+        {
+          "categories": [
+            "carRental",
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal",
+          "multiplier": 5,
+          "note": "Hotels, vacation rentals and rental cars on Capital One Travel."
+        },
+        {
+          "categories": [
+            "entertainment"
+          ],
+          "channel": "any",
+          "id": "entertainment",
+          "merchants": [
+            "capitalone-entertainment"
+          ],
+          "multiplier": 5
+        }
+      ],
       "firstYearFeeWaived": false,
       "foreignTransactionFee": 0.0,
       "id": "capitalone-quicksilver",
       "issuerID": "capitalone",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Capital One Quicksilver",
       "network": "mastercard",
       "perks": [],
       "protections": [],
       "shortName": "Quicksilver",
-      "sources": [],
+      "sources": [
+        "https://www.capitalone.com/credit-cards/quicksilver/"
+      ],
       "status": "available",
       "tags": [
         "cash back",
         "no annual fee",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 495,
@@ -3478,6 +3955,7 @@
           "#C4C8CD"
         ],
         "finish": "polishedMetal",
+        "imageURL": "https://img.bilt.com/43819/1790799681-bilt-aspen.webp",
         "orientation": "horizontal",
         "pattern": "rings",
         "text": "#1F2226"
@@ -3592,12 +4070,28 @@
           "#1C1E24"
         ],
         "finish": "matte",
+        "imageURL": "https://img.bilt.com/43819/1790799681-bilt-vail.webp",
         "orientation": "horizontal",
         "pattern": "topography",
         "text": "#E5E7EB"
       },
       "baseMultiplier": 1.0,
-      "credits": [],
+      "credits": [
+        {
+          "amount": 50,
+          "cadence": "semiannual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.4,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "hotel",
+          "name": "Bilt Travel hotel credit",
+          "resetBasis": "calendar"
+        }
+      ],
       "currencyID": "bilt",
       "downgradeOptions": [
         "bilt-blue"
@@ -3609,9 +4103,49 @@
             "groceries"
           ],
           "channel": "any",
-          "conditionNote": "3x on dining or groceries, whichever you choose.",
+          "conditionNote": "3x on the one you pick, dining or groceries. Groceries are capped at $25,000 a year. You can switch each January.",
           "id": "dining-or-groceries",
           "multiplier": 3
+        },
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal-hotels",
+          "multiplier": 4
+        },
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal-flights",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "rideshare"
+          ],
+          "channel": "any",
+          "conditionNote": "Once your Bilt and Lyft accounts are linked.",
+          "id": "lyft",
+          "merchants": [
+            "lyft"
+          ],
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "bilt-dining",
+          "merchants": [
+            "bilt-dining"
+          ],
+          "multiplier": 6,
+          "note": "Up to 6x at Bilt Dining restaurants."
         },
         {
           "categories": [
@@ -3633,9 +4167,9 @@
             "rent"
           ],
           "channel": "any",
-          "conditionNote": "Rent earning depends on everyday spend that month.",
+          "conditionNote": "Rent or mortgage: up to 1.25x, depending on how much you spend on everyday purchases that month.",
           "id": "rent",
-          "multiplier": 1
+          "multiplier": 1.25
         }
       ],
       "firstYearFeeWaived": false,
@@ -3643,19 +4177,22 @@
       "id": "bilt-obsidian",
       "issuerID": "bilt",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Bilt Obsidian Card",
       "network": "mastercard",
       "perks": [],
       "protections": [],
       "shortName": "Bilt Obsidian",
-      "sources": [],
+      "sources": [
+        "https://bilt.com/card/obsidian"
+      ],
       "status": "available",
       "tags": [
         "rent",
         "transferable",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -3667,6 +4204,7 @@
           "#4A74F0"
         ],
         "finish": "gloss",
+        "imageURL": "https://img.bilt.com/43819/1790799681-bilt-tahoe.webp",
         "orientation": "horizontal",
         "pattern": "lines",
         "text": "#FFFFFF"
@@ -3678,12 +4216,52 @@
       "earnRules": [
         {
           "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal-hotels",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal-flights",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "rideshare"
+          ],
+          "channel": "any",
+          "conditionNote": "Once your Bilt and Lyft accounts are linked.",
+          "id": "lyft",
+          "merchants": [
+            "lyft"
+          ],
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "bilt-dining",
+          "merchants": [
+            "bilt-dining"
+          ],
+          "multiplier": 4,
+          "note": "Up to 4x at Bilt Dining restaurants."
+        },
+        {
+          "categories": [
             "rent"
           ],
           "channel": "any",
-          "conditionNote": "Rent earning depends on everyday spend that month.",
+          "conditionNote": "Rent, mortgage or HOA: up to 1.25x, depending on how much you spend on everyday purchases that month.",
           "id": "rent",
-          "multiplier": 1
+          "multiplier": 1.25
         }
       ],
       "firstYearFeeWaived": false,
@@ -3691,19 +4269,23 @@
       "id": "bilt-blue",
       "issuerID": "bilt",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Bilt Blue Card",
       "network": "mastercard",
       "perks": [],
       "protections": [],
       "shortName": "Bilt Blue",
-      "sources": [],
+      "sources": [
+        "https://bilt.com/card/blue"
+      ],
       "status": "available",
       "tags": [
         "rent",
         "no annual fee",
-        "transferable"
+        "transferable",
+        "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -3715,6 +4297,7 @@
           "#2E343C"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.wellsfargo.com/rv/next/images/cards/autograph.webp?v=4600be9",
         "orientation": "horizontal",
         "pattern": "diagonal",
         "text": "#F4F4F5"
@@ -3789,6 +4372,7 @@
           "#2B3D59"
         ],
         "finish": "brushedMetal",
+        "imageURL": "https://creditcards.wellsfargo.com/W-Card-MarketPlace/v11-18-26/images/Products/AutographJourney/WF_Autograph_Journey_Card_d.png",
         "orientation": "horizontal",
         "pattern": "lines",
         "text": "#F1F3F6"
@@ -3806,7 +4390,8 @@
           "enrollmentRequired": false,
           "id": "airline",
           "name": "Airline credit",
-          "resetBasis": "calendar"
+          "note": "Once a year after an airline purchase of $50 or more.",
+          "resetBasis": "cardmemberYear"
         }
       ],
       "currencyID": "wf-rewards",
@@ -3848,18 +4433,21 @@
       "id": "wf-autograph-journey",
       "issuerID": "wellsfargo",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Wells Fargo Autograph Journey",
       "network": "visa",
       "perks": [],
       "protections": [],
       "shortName": "Autograph Journey",
-      "sources": [],
+      "sources": [
+        "https://creditcards.wellsfargo.com/cards/autograph-journey-view-details/"
+      ],
       "status": "available",
       "tags": [
         "travel",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -3871,6 +4459,7 @@
           "#A3303F"
         ],
         "finish": "gloss",
+        "imageURL": "https://creditcards.wellsfargo.com/W-Card-PaidDigital/v11-18-26/images/Products/ActiveCash/active_cash_card.png",
         "orientation": "horizontal",
         "pattern": "dots",
         "text": "#FFFFFF"
@@ -3885,18 +4474,22 @@
       "id": "wf-active-cash",
       "issuerID": "wellsfargo",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Wells Fargo Active Cash",
       "network": "visa",
       "perks": [],
       "protections": [],
       "shortName": "Active Cash",
-      "sources": [],
+      "sources": [
+        "https://creditcards.wellsfargo.com/cards/active-cash-credit-card",
+        "https://wellsfargo.com/credit-cards/active-cash/terms"
+      ],
       "status": "available",
       "tags": [
         "cash back",
         "no annual fee"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -3930,13 +4523,52 @@
         },
         {
           "categories": [
-            "dining",
-            "gas",
-            "groceries",
-            "rideshare"
+            "everythingElse"
           ],
           "channel": "any",
-          "conditionNote": "2% only when you pay with Apple Pay.",
+          "conditionNote": "With Apple Pay. Each merchant has its own exclusions.",
+          "id": "apple-pay-partners",
+          "merchants": [
+            "ace-hardware",
+            "booking-com",
+            "chargepoint",
+            "exxonmobil",
+            "hertz",
+            "nike",
+            "uber",
+            "uber-eats",
+            "walgreens"
+          ],
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "dining",
+            "drugstores",
+            "entertainment",
+            "evCharging",
+            "everythingElse",
+            "fitness",
+            "gas",
+            "groceries",
+            "homeImprovement",
+            "hotels",
+            "internetCable",
+            "officeSupplies",
+            "onlineRetail",
+            "parkingTolls",
+            "phone",
+            "rideshare",
+            "streaming",
+            "transit",
+            "travelOther",
+            "wholesaleClubs"
+          ],
+          "channel": "any",
+          "conditionNote": "2% only when you pay with Apple Pay; 1% with the physical card.",
           "id": "apple-pay",
           "multiplier": 2
         }
@@ -3946,19 +4578,22 @@
       "id": "apple-card",
       "issuerID": "apple",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Apple Card",
       "network": "mastercard",
       "perks": [],
       "protections": [],
       "shortName": "Apple Card",
-      "sources": [],
+      "sources": [
+        "https://www.apple.com/apple-card/"
+      ],
       "status": "available",
       "tags": [
         "cash back",
         "no annual fee",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -3982,16 +4617,22 @@
         {
           "annualCap": 10000,
           "categories": [
+            "airfare",
+            "carRental",
             "dining",
             "drugstores",
             "evCharging",
             "gas",
             "homeImprovement",
+            "hotels",
+            "internetCable",
             "onlineRetail",
+            "phone",
+            "streaming",
             "travelOther"
           ],
           "channel": "any",
-          "conditionNote": "3% in the one category you choose; 3% and 2% share a $2,500 quarterly cap.",
+          "conditionNote": "3% in the one category you choose (you can change it monthly). The 3% and 2% share a $2,500 quarterly cap.",
           "id": "choice",
           "multiplier": 3
         },
@@ -4002,6 +4643,7 @@
             "wholesaleClubs"
           ],
           "channel": "any",
+          "conditionNote": "Shares the $2,500 quarterly cap with the 3% category.",
           "id": "groceries",
           "multiplier": 2
         }
@@ -4011,18 +4653,22 @@
       "id": "bofa-customized-cash",
       "issuerID": "bofa",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Bank of America Customized Cash Rewards",
       "network": "visa",
       "perks": [],
       "protections": [],
       "shortName": "Customized Cash",
-      "sources": [],
+      "sources": [
+        "https://bankofamerica.com/credit-cards/products/cash-back-credit-card",
+        "https://promo.bankofamerica.com/cashrewards/"
+      ],
       "status": "available",
       "tags": [
         "cash back",
         "no annual fee"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 0,
@@ -4034,6 +4680,7 @@
           "#F7A35C"
         ],
         "finish": "frosted",
+        "imageURL": "https://ecm.capitalone.com/WCM/dfs-card/images/it-card-marquee/rdesktop.png",
         "orientation": "horizontal",
         "pattern": "rings",
         "text": "#2A1407"
@@ -4049,7 +4696,7 @@
             "everythingElse"
           ],
           "channel": "any",
-          "conditionNote": "5% on quarterly categories you activate, up to $1,500 a quarter.",
+          "conditionNote": "5% on quarterly categories you activate, up to the quarterly maximum.",
           "id": "rotating",
           "multiplier": 5
         }
@@ -4059,19 +4706,22 @@
       "id": "discover-it",
       "issuerID": "discover",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Discover it Cash Back",
       "network": "discover",
       "perks": [],
       "protections": [],
       "shortName": "Discover it",
-      "sources": [],
+      "sources": [
+        "https://www.discover.com/credit-cards/cash-back/it-card.html"
+      ],
       "status": "available",
       "tags": [
         "cash back",
         "no annual fee",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "annualFee": 95,
@@ -4083,6 +4733,7 @@
           "#1F4E79"
         ],
         "finish": "gloss",
+        "imageURL": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/1bbt_sigcm_v_atmos_ascent_250.png",
         "orientation": "horizontal",
         "pattern": "topography",
         "text": "#FFFFFF"
@@ -4101,17 +4752,20 @@
           "merchants": [
             "alaska"
           ],
-          "multiplier": 3
+          "multiplier": 3,
+          "note": "Alaska and Hawaiian Airlines."
         },
         {
           "categories": [
             "evCharging",
             "gas",
+            "internetCable",
             "rideshare",
+            "streaming",
             "transit"
           ],
           "channel": "any",
-          "id": "gas-transit",
+          "id": "everyday",
           "multiplier": 2
         }
       ],
@@ -4120,6 +4774,7 @@
       "id": "atmos-ascent",
       "issuerID": "bankofamerica-atmos",
       "kind": "personal",
+      "lastVerified": "2026-11-29",
       "name": "Atmos Rewards Ascent Visa",
       "network": "visa",
       "perks": [
@@ -4130,19 +4785,26 @@
         },
         {
           "id": "companion",
-          "name": "Companion fare each year",
+          "name": "$99 Companion Fare each anniversary after $6,000 spend",
           "symbol": "person.2.fill"
+        },
+        {
+          "id": "inflight",
+          "name": "20% back on inflight purchases",
+          "symbol": "cup.and.saucer.fill"
         }
       ],
       "protections": [],
       "shortName": "Atmos Ascent",
-      "sources": [],
+      "sources": [
+        "https://bankofamerica.com/credit-cards/products/alaska-airlines-credit-card"
+      ],
       "status": "available",
       "tags": [
         "airline",
         "No foreign transaction fees"
       ],
-      "verification": "unverified"
+      "verification": "researched"
     }
   ],
   "disclaimer": "PointApp's card details come from issuers' public pages and general knowledge. Terms, credits, transfer partners and offers change often and can depend on you, so check the issuer before you apply, book or transfer. PointApp isn't affiliated with any bank or loyalty programme, and nothing here is financial advice.",
@@ -4490,6 +5152,60 @@
       "id": "avis",
       "name": "Avis or Budget",
       "symbol": "car.side.fill"
+    },
+    {
+      "defaultCategory": "hotels",
+      "id": "united-hotels",
+      "name": "United Hotels",
+      "symbol": "bed.double.fill"
+    },
+    {
+      "defaultCategory": "entertainment",
+      "id": "capitalone-entertainment",
+      "name": "Capital One Entertainment",
+      "symbol": "ticket.fill"
+    },
+    {
+      "defaultCategory": "gas",
+      "id": "exxonmobil",
+      "name": "Exxon Mobil",
+      "symbol": "fuelpump.fill"
+    },
+    {
+      "defaultCategory": "evCharging",
+      "id": "chargepoint",
+      "name": "ChargePoint",
+      "symbol": "bolt.car.fill"
+    },
+    {
+      "defaultCategory": "drugstores",
+      "id": "walgreens",
+      "name": "Walgreens",
+      "symbol": "cross.case.fill"
+    },
+    {
+      "defaultCategory": "everythingElse",
+      "id": "nike",
+      "name": "Nike",
+      "symbol": "figure.run"
+    },
+    {
+      "defaultCategory": "carRental",
+      "id": "hertz",
+      "name": "Hertz",
+      "symbol": "car.side.fill"
+    },
+    {
+      "defaultCategory": "hotels",
+      "id": "booking-com",
+      "name": "Booking.com",
+      "symbol": "bed.double.fill"
+    },
+    {
+      "defaultCategory": "homeImprovement",
+      "id": "ace-hardware",
+      "name": "Ace Hardware",
+      "symbol": "hammer.fill"
     },
     {
       "defaultCategory": "airfare",
@@ -5921,8 +6637,9 @@
     {
       "from": "chase-ur",
       "increment": 1000,
+      "lastVerified": "2026-11-29",
       "minimum": 1000,
-      "note": "Unverified as of Oct 21, 2026: Chase announced 4:3 for Sapphire Preferred and some business cards (Sep 2026 notes); the Oct 2026 partner page shows 1:1 without card detail.",
+      "note": "4:3 for Sapphire Preferred and Ink Business Preferred since Oct 1, 2026 (Chase newsroom).",
       "ratioFrom": 4,
       "ratioTo": 3,
       "requiresCardIDs": [
@@ -5930,13 +6647,14 @@
         "chase-ink-preferred"
       ],
       "to": "hyatt",
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "from": "chase-ur",
       "increment": 1000,
+      "lastVerified": "2026-11-29",
       "minimum": 1000,
-      "note": "Unverified as of Oct 21, 2026: listed in the Sep 2026 notes but not on Chase's Oct 2026 partner page. Check the live transfer page first.",
+      "note": "On Chase's partner list; Chase gives 1:1 for all partners except Hyatt.",
       "ratioFrom": 1,
       "ratioTo": 1,
       "requiresCardIDs": [
@@ -5945,7 +6663,7 @@
         "chase-ink-preferred"
       ],
       "to": "wyndham",
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "from": "citi-ty",
@@ -6530,12 +7248,12 @@
       "increment": 1000,
       "lastVerified": "2026-10-21",
       "minimum": 2000,
-      "note": "1:1 on Oct 21, 2026.",
+      "note": "1:1 on Bilt's partner list (checked Nov 29, 2026).",
       "ratioFrom": 1,
       "ratioTo": 1,
       "scheduledChange": {
         "effectiveOn": "2027-01-01",
-        "note": "Reported change to 4:3 from Jan 1, 2027. Check Bilt before transferring.",
+        "note": "Reported change to 4:3 from Jan 1, 2027. No Bilt or Hyatt page confirms it yet.",
         "ratioFrom": 4,
         "ratioTo": 3,
         "verification": "unverified"
@@ -6545,27 +7263,33 @@
     },
     {
       "from": "bilt",
-      "note": "Unverified as of Oct 21, 2026: on Bilt's Oct 2026 list but missing from its Sep 2026 support page. Check the live transfer page first.",
+      "lastVerified": "2026-11-29",
+      "minimum": 2000,
+      "note": "Added Jun 22, 2026 (Bilt newsroom).",
       "ratioFrom": 1,
       "ratioTo": 2,
       "to": "iprefer",
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "from": "bilt",
-      "note": "Unverified as of Oct 21, 2026: on Bilt's Oct 2026 list only; not in the Sep 2026 notes. Check the live transfer page first.",
+      "lastVerified": "2026-11-29",
+      "minimum": 2000,
+      "note": "Added Sep 23, 2026 (Bilt newsroom). Link your accounts first.",
       "ratioFrom": 2,
       "ratioTo": 1,
       "to": "amtrak",
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "from": "bilt",
-      "note": "Unverified as of Oct 21, 2026: in the Sep 2026 notes but not on Bilt's Oct 2026 list. Check the live transfer page first.",
+      "lastVerified": "2026-11-29",
+      "minimum": 2000,
+      "note": "On Bilt's support partner list (undated).",
       "ratioFrom": 1,
       "ratioTo": 1,
       "to": "spirit",
-      "verification": "unverified"
+      "verification": "researched"
     },
     {
       "from": "wf-rewards",
@@ -7397,5 +8121,5 @@
       "verification": "researched"
     }
   ],
-  "version": "2026.11.2"
+  "version": "2026.11.3"
 }
