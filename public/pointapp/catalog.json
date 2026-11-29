@@ -1,0 +1,7401 @@
+{
+  "cards": [
+    {
+      "annualFee": 795,
+      "art": {
+        "accent": "#A9B7C6",
+        "colors": [
+          "#0B1F3A",
+          "#13294B",
+          "#1C3557"
+        ],
+        "finish": "brushedMetal",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#E8EEF5"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 300,
+          "cadence": "annual",
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "defaultValuePercent": 0.95,
+          "earnsPointsOnCreditedPortion": false,
+          "enrollmentRequired": false,
+          "id": "travel",
+          "name": "$300 travel credit",
+          "note": "Any travel purchase. Covered purchases don't earn points.",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 250,
+          "cadence": "semiannual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.4,
+          "earnsPointsOnCreditedPortion": false,
+          "enrollmentRequired": false,
+          "id": "the-edit",
+          "name": "The Edit hotel credit",
+          "note": "Prepaid stays of 2+ nights booked through The Edit on Chase Travel.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 150,
+          "cadence": "semiannual",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "dining",
+          "merchants": [
+            "opentable"
+          ],
+          "name": "Sapphire Exclusive Tables dining",
+          "note": "Participating restaurants booked through OpenTable.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 150,
+          "cadence": "semiannual",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "endsOn": "2027-12-31",
+          "enrollmentRequired": true,
+          "id": "stubhub",
+          "merchants": [
+            "stubhub"
+          ],
+          "name": "StubHub and viagogo",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 25,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.4,
+          "earnsPointsOnCreditedPortion": true,
+          "endsOn": "2027-12-31",
+          "enrollmentRequired": false,
+          "id": "doordash",
+          "merchants": [
+            "doordash"
+          ],
+          "name": "DoorDash promos",
+          "note": "A $5 restaurant promo and two $10 promos for groceries and retail each month.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 10,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.7,
+          "earnsPointsOnCreditedPortion": true,
+          "endsOn": "2027-09-30",
+          "enrollmentRequired": false,
+          "id": "lyft",
+          "merchants": [
+            "lyft"
+          ],
+          "name": "Lyft credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 10,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.2,
+          "earnsPointsOnCreditedPortion": true,
+          "endsOn": "2027-12-31",
+          "enrollmentRequired": true,
+          "id": "peloton",
+          "merchants": [
+            "peloton"
+          ],
+          "name": "Peloton membership",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 250,
+          "cadence": "annual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": false,
+          "endsOn": "2026-12-31",
+          "enrollmentRequired": false,
+          "id": "chase-hotels",
+          "name": "Select Chase Travel hotels",
+          "note": "Select hotels, 2+ nights, booked on Chase Travel.",
+          "resetBasis": "calendar",
+          "startsOn": "2026-01-01"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "chase-ur",
+      "downgradeOptions": [
+        "chase-sapphire-preferred",
+        "chase-freedom-unlimited",
+        "chase-freedom-flex"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "issuerPortal",
+          "id": "chase-travel",
+          "multiplier": 8,
+          "note": "All Chase Travel purchases, including The Edit."
+        },
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "direct",
+          "id": "flights-direct",
+          "multiplier": 4
+        },
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "direct",
+          "id": "hotels-direct",
+          "multiplier": 4
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "rideshare"
+          ],
+          "channel": "any",
+          "endsOn": "2027-09-30",
+          "id": "lyft",
+          "merchants": [
+            "lyft"
+          ],
+          "multiplier": 5
+        },
+        {
+          "categories": [
+            "fitness"
+          ],
+          "channel": "any",
+          "conditionNote": "10x on Peloton equipment over $150, up to 50,000 points.",
+          "endsOn": "2027-12-31",
+          "id": "peloton",
+          "merchants": [
+            "peloton"
+          ],
+          "multiplier": 10
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "chase-sapphire-reserve",
+      "issuerID": "chase",
+      "kind": "personal",
+      "lastVerified": "2026-05-28",
+      "name": "Chase Sapphire Reserve",
+      "network": "visa",
+      "perks": [
+        {
+          "id": "lounges",
+          "name": "Sapphire Lounges and Priority Pass",
+          "symbol": "sofa.fill"
+        },
+        {
+          "detail": "Through 2027-12-31.",
+          "id": "ihg-platinum",
+          "name": "IHG One Rewards Platinum status",
+          "symbol": "building.2.fill"
+        },
+        {
+          "detail": "Through 2027-06-22.",
+          "id": "apple",
+          "name": "Apple TV+ and Apple Music",
+          "symbol": "play.tv.fill"
+        },
+        {
+          "id": "dashpass",
+          "name": "DashPass membership",
+          "symbol": "takeoutbag.and.cup.and.straw.fill"
+        }
+      ],
+      "protections": [
+        {
+          "kind": "rentalCar",
+          "limit": 75000,
+          "primary": true,
+          "summary": "Primary cover for theft and collision on most rentals, up to $75,000, when you decline the rental company's cover."
+        },
+        {
+          "kind": "tripCancellation",
+          "limit": 10000,
+          "summary": "Up to $10,000 per traveller and $20,000 per trip for covered prepaid, non-refundable travel."
+        },
+        {
+          "kind": "tripDelay",
+          "limit": 500,
+          "summary": "Delays over 6 hours or overnight: up to $500 per traveller for meals, lodging and essentials."
+        },
+        {
+          "kind": "lostLuggage",
+          "limit": 3000,
+          "summary": "Up to $3,000 per traveller."
+        },
+        {
+          "kind": "baggageDelay",
+          "limit": 500,
+          "summary": "Bags over 6 hours late: up to $100 a day for 5 days."
+        },
+        {
+          "kind": "emergencyEvacuation",
+          "limit": 100000,
+          "summary": "Up to $100,000 when 100+ miles from home."
+        },
+        {
+          "kind": "purchaseProtection",
+          "limit": 10000,
+          "summary": "120 days against damage or theft, up to $10,000 per item."
+        },
+        {
+          "kind": "returnProtection",
+          "limit": 500,
+          "summary": "Up to $500 per item, $1,000 a year, when a store won't take it back within 90 days."
+        },
+        {
+          "kind": "extendedWarranty",
+          "summary": "Adds a year to US warranties of three years or less."
+        }
+      ],
+      "shortName": "Sapphire Reserve",
+      "sources": [
+        "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+        "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC64415.html"
+      ],
+      "status": "available",
+      "summary": "Strong on direct flights and hotels, dining and Chase Travel, with the broadest travel insurance of the premium cards.",
+      "tags": [
+        "travel",
+        "premium",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "researched"
+    },
+    {
+      "annualFee": 95,
+      "art": {
+        "accent": "#C8D8EE",
+        "colors": [
+          "#1B4F9C",
+          "#2361B5",
+          "#2C6BC4"
+        ],
+        "finish": "brushedMetal",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#F3F7FC"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 50,
+          "cadence": "annual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "hotel",
+          "name": "$50 Chase Travel hotel credit",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "chase-ur",
+      "downgradeOptions": [
+        "chase-freedom-unlimited",
+        "chase-freedom-flex"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "issuerPortal",
+          "id": "chase-travel",
+          "multiplier": 5
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "streaming"
+          ],
+          "channel": "any",
+          "id": "streaming",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "groceries"
+          ],
+          "channel": "any",
+          "conditionNote": "Online grocery only, not Target, Walmart or wholesale clubs.",
+          "id": "groceries-online",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "any",
+          "id": "travel",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "chase-sapphire-preferred",
+      "issuerID": "chase",
+      "kind": "personal",
+      "name": "Chase Sapphire Preferred",
+      "network": "visa",
+      "perks": [],
+      "protections": [
+        {
+          "kind": "rentalCar",
+          "primary": true,
+          "summary": "Primary rental car cover."
+        },
+        {
+          "kind": "tripDelay",
+          "limit": 500,
+          "summary": "Delays over 12 hours: up to $500."
+        },
+        {
+          "kind": "tripCancellation",
+          "limit": 10000,
+          "summary": "Up to $10,000 per traveller."
+        },
+        {
+          "kind": "baggageDelay",
+          "limit": 500,
+          "summary": "Up to $100 a day for 5 days."
+        }
+      ],
+      "shortName": "Sapphire Preferred",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "travel",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFFFFF",
+        "colors": [
+          "#1F7ACB",
+          "#3E95DD",
+          "#6FB8F0"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "diagonal",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.5,
+      "credits": [],
+      "currencyID": "chase-ur",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "issuerPortal",
+          "id": "chase-travel",
+          "multiplier": 5
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "drugstores"
+          ],
+          "channel": "any",
+          "id": "drugstores",
+          "multiplier": 3
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 3,
+      "id": "chase-freedom-unlimited",
+      "issuerID": "chase",
+      "kind": "personal",
+      "name": "Chase Freedom Unlimited",
+      "network": "visa",
+      "perks": [],
+      "protections": [
+        {
+          "kind": "purchaseProtection",
+          "limit": 500,
+          "summary": "120 days, up to $500 per claim."
+        },
+        {
+          "kind": "extendedWarranty",
+          "summary": "Adds a year to US warranties of three years or less."
+        }
+      ],
+      "shortName": "Freedom Unlimited",
+      "sources": [],
+      "status": "available",
+      "summary": "Points become fully transferable when paired with a Sapphire or Ink Preferred.",
+      "tags": [
+        "no annual fee",
+        "everyday"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFFFFF",
+        "colors": [
+          "#1A5FA8",
+          "#2B7CC6",
+          "#39A0E0"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "waves",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "chase-ur",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "annualCap": 6000,
+          "categories": [
+            "everythingElse"
+          ],
+          "channel": "any",
+          "conditionNote": "5x on quarterly categories you activate, up to $1,500 a quarter.",
+          "id": "rotating",
+          "multiplier": 5
+        },
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "issuerPortal",
+          "id": "chase-travel",
+          "multiplier": 5
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "drugstores"
+          ],
+          "channel": "any",
+          "id": "drugstores",
+          "multiplier": 3
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 3,
+      "id": "chase-freedom-flex",
+      "issuerID": "chase",
+      "kind": "personal",
+      "name": "Chase Freedom Flex",
+      "network": "mastercard",
+      "perks": [],
+      "protections": [
+        {
+          "kind": "cellPhone",
+          "limit": 800,
+          "summary": "Up to $800 a claim with a $50 deductible when you pay your phone bill with the card."
+        },
+        {
+          "kind": "purchaseProtection",
+          "limit": 500,
+          "summary": "120 days, up to $500 per claim."
+        }
+      ],
+      "shortName": "Freedom Flex",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "no annual fee",
+        "rotating categories"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 95,
+      "art": {
+        "accent": "#8E99A8",
+        "colors": [
+          "#13161C",
+          "#20242C",
+          "#2A2F38"
+        ],
+        "finish": "brushedMetal",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#E4E8EE"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "chase-ur",
+      "downgradeOptions": [
+        "chase-ink-unlimited",
+        "chase-ink-cash"
+      ],
+      "earnRules": [
+        {
+          "annualCap": 150000,
+          "categories": [
+            "airfare",
+            "carRental",
+            "hotels",
+            "internetCable",
+            "phone",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "any",
+          "id": "biz-3x",
+          "multiplier": 3,
+          "note": "Also shipping and social or search ads."
+        },
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "issuerPortal",
+          "id": "chase-travel",
+          "multiplier": 5
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "chase-ink-preferred",
+      "issuerID": "chase",
+      "kind": "business",
+      "name": "Ink Business Preferred",
+      "network": "visa",
+      "perks": [],
+      "protections": [
+        {
+          "kind": "rentalCar",
+          "primary": true,
+          "summary": "Primary cover when renting for business."
+        },
+        {
+          "kind": "cellPhone",
+          "limit": 1000,
+          "summary": "Up to $1,000 a claim, $100 deductible."
+        }
+      ],
+      "shortName": "Ink Preferred",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "business",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFFFFF",
+        "colors": [
+          "#0E6B6B",
+          "#138585",
+          "#1FA3A3"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "grid",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "chase-ur",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "annualCap": 25000,
+          "categories": [
+            "internetCable",
+            "officeSupplies",
+            "phone"
+          ],
+          "channel": "any",
+          "id": "office-telecom",
+          "multiplier": 5
+        },
+        {
+          "annualCap": 25000,
+          "categories": [
+            "dining",
+            "gas"
+          ],
+          "channel": "any",
+          "id": "gas-dining",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 3,
+      "id": "chase-ink-cash",
+      "issuerID": "chase",
+      "kind": "business",
+      "name": "Ink Business Cash",
+      "network": "visa",
+      "perks": [],
+      "protections": [],
+      "shortName": "Ink Cash",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "business",
+        "no annual fee"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFFFFF",
+        "colors": [
+          "#1D8CA1",
+          "#27A3BA",
+          "#5CC3D6"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "diagonal",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.5,
+      "credits": [],
+      "currencyID": "chase-ur",
+      "downgradeOptions": [],
+      "earnRules": [],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 3,
+      "id": "chase-ink-unlimited",
+      "issuerID": "chase",
+      "kind": "business",
+      "name": "Ink Business Unlimited",
+      "network": "visa",
+      "perks": [],
+      "protections": [],
+      "shortName": "Ink Unlimited",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "business",
+        "no annual fee"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 150,
+      "art": {
+        "accent": "#6CACE4",
+        "colors": [
+          "#0D3B8C",
+          "#1550B0",
+          "#1E5BC6"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "waves",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 50,
+          "cadence": "semiannual",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "hotel",
+          "merchants": [
+            "renowned-hotels"
+          ],
+          "name": "Renowned Hotels credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "united",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "any",
+          "id": "united",
+          "merchants": [
+            "united"
+          ],
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "direct",
+          "id": "hotels-direct",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": true,
+      "foreignTransactionFee": 0.0,
+      "id": "chase-united-explorer",
+      "issuerID": "chase",
+      "kind": "personal",
+      "name": "United Explorer Card",
+      "network": "visa",
+      "perks": [
+        {
+          "id": "bag",
+          "name": "First checked bag free",
+          "symbol": "suitcase.rolling.fill"
+        },
+        {
+          "id": "priority",
+          "name": "Priority boarding",
+          "symbol": "figure.walk"
+        }
+      ],
+      "protections": [
+        {
+          "kind": "rentalCar",
+          "primary": true,
+          "summary": "Primary rental car cover."
+        },
+        {
+          "kind": "tripDelay",
+          "limit": 500,
+          "summary": "Delays over 12 hours: up to $500."
+        }
+      ],
+      "shortName": "United Explorer",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "airline",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 350,
+      "art": {
+        "accent": "#BFD0E4",
+        "colors": [
+          "#3E4C61",
+          "#55657D",
+          "#6E7F96"
+        ],
+        "finish": "brushedMetal",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#F2F6FA"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 200,
+          "cadence": "annual",
+          "defaultValuePercent": 0.8,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "united-travelbank",
+          "merchants": [
+            "united"
+          ],
+          "name": "United TravelBank cash",
+          "note": "Shows up as United TravelBank cash for united.com and the app.",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 150,
+          "cadence": "annual",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "renowned",
+          "merchants": [
+            "renowned-hotels"
+          ],
+          "name": "Renowned Hotels credit",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 8,
+          "cadence": "monthly",
+          "categories": [
+            "rideshare"
+          ],
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "periodOverrides": {
+            "12": 12
+          },
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 80,
+          "cadence": "annual",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "avis",
+          "merchants": [
+            "avis"
+          ],
+          "name": "Avis or Budget credit",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 15,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.35,
+          "earnsPointsOnCreditedPortion": true,
+          "endsOn": "2027-12-31",
+          "enrollmentRequired": false,
+          "id": "instacart",
+          "merchants": [
+            "instacart"
+          ],
+          "name": "Instacart credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 150,
+          "cadence": "annual",
+          "defaultValuePercent": 0.1,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "jsx",
+          "merchants": [
+            "jsx"
+          ],
+          "name": "JSX credit",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "united",
+      "downgradeOptions": [
+        "chase-united-explorer"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "any",
+          "id": "united",
+          "merchants": [
+            "united"
+          ],
+          "multiplier": 4,
+          "note": "10x total on United flights with MileagePlus earning."
+        },
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "any",
+          "id": "renowned",
+          "merchants": [
+            "renowned-hotels"
+          ],
+          "multiplier": 5
+        },
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "any",
+          "id": "travel",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "streaming"
+          ],
+          "channel": "any",
+          "id": "streaming",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "chase-united-quest",
+      "issuerID": "chase",
+      "kind": "personal",
+      "lastVerified": "2026-05-28",
+      "name": "United Quest Card",
+      "network": "visa",
+      "perks": [
+        {
+          "id": "bags",
+          "name": "First and second checked bags free",
+          "symbol": "suitcase.rolling.fill"
+        },
+        {
+          "id": "award-discount",
+          "name": "Award flight discounts",
+          "symbol": "tag.fill"
+        }
+      ],
+      "protections": [
+        {
+          "kind": "rentalCar",
+          "limit": 60000,
+          "primary": true,
+          "summary": "Primary rental car cover, up to $60,000."
+        },
+        {
+          "kind": "tripCancellation",
+          "limit": 1500,
+          "summary": "Up to $1,500 per traveller and $6,000 per trip."
+        },
+        {
+          "kind": "tripDelay",
+          "limit": 500,
+          "summary": "Delays over 12 hours or overnight: up to $500 per ticket."
+        },
+        {
+          "kind": "baggageDelay",
+          "limit": 300,
+          "summary": "Up to $100 a day for 3 days."
+        },
+        {
+          "kind": "lostLuggage",
+          "limit": 3000,
+          "summary": "Up to $3,000 per traveller."
+        },
+        {
+          "kind": "purchaseProtection",
+          "limit": 10000,
+          "summary": "120 days, up to $10,000 per claim."
+        },
+        {
+          "kind": "extendedWarranty",
+          "summary": "Adds a year to US warranties of three years or less."
+        }
+      ],
+      "shortName": "United Quest",
+      "sources": [
+        "https://creditcards.chase.com/travel-credit-cards/united/united-quest"
+      ],
+      "status": "available",
+      "tags": [
+        "airline",
+        "No foreign transaction fees"
+      ],
+      "verification": "researched"
+    },
+    {
+      "annualFee": 695,
+      "art": {
+        "accent": "#8FA8C8",
+        "colors": [
+          "#141A24",
+          "#1E2633",
+          "#2A3445"
+        ],
+        "finish": "polishedMetal",
+        "orientation": "horizontal",
+        "pattern": "none",
+        "text": "#E6ECF4"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 200,
+          "cadence": "annual",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "renowned",
+          "merchants": [
+            "renowned-hotels"
+          ],
+          "name": "Renowned Hotels credit",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 12,
+          "cadence": "monthly",
+          "categories": [
+            "rideshare"
+          ],
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "periodOverrides": {
+            "12": 18
+          },
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "united",
+      "downgradeOptions": [
+        "chase-united-quest",
+        "chase-united-explorer"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "any",
+          "id": "united",
+          "merchants": [
+            "united"
+          ],
+          "multiplier": 4
+        },
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "any",
+          "id": "travel",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "chase-united-club",
+      "issuerID": "chase",
+      "kind": "personal",
+      "name": "United Club Card",
+      "network": "visa",
+      "perks": [
+        {
+          "id": "club",
+          "name": "United Club membership",
+          "symbol": "sofa.fill"
+        },
+        {
+          "id": "bags",
+          "name": "Two free checked bags",
+          "symbol": "suitcase.rolling.fill"
+        }
+      ],
+      "protections": [
+        {
+          "kind": "rentalCar",
+          "primary": true,
+          "summary": "Primary rental car cover."
+        },
+        {
+          "kind": "tripDelay",
+          "limit": 500,
+          "summary": "Delays over 6 hours: up to $500."
+        }
+      ],
+      "shortName": "United Club",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "airline",
+        "premium",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 95,
+      "art": {
+        "accent": "#5B7FA6",
+        "colors": [
+          "#D9E1E8",
+          "#E6ECF1",
+          "#F2F4F6"
+        ],
+        "finish": "frosted",
+        "orientation": "horizontal",
+        "pattern": "topography",
+        "text": "#1F2A44"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "hyatt",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "any",
+          "id": "hyatt",
+          "merchants": [
+            "hyatt"
+          ],
+          "multiplier": 4
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "direct",
+          "id": "airfare",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "rideshare",
+            "transit"
+          ],
+          "channel": "any",
+          "id": "transit",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "fitness"
+          ],
+          "channel": "any",
+          "id": "fitness",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "chase-world-of-hyatt",
+      "issuerID": "chase",
+      "kind": "personal",
+      "name": "World of Hyatt Credit Card",
+      "network": "visa",
+      "perks": [
+        {
+          "id": "free-night",
+          "name": "Category 1-4 free night each year",
+          "symbol": "moon.stars.fill"
+        },
+        {
+          "id": "discoverist",
+          "name": "Discoverist status",
+          "symbol": "star.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "Hyatt Card",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "hotel",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 99,
+      "art": {
+        "accent": "#F37021",
+        "colors": [
+          "#1D2B36",
+          "#26394A",
+          "#30475C"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "none",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 3,
+      "credits": [
+        {
+          "amount": 50,
+          "cadence": "annual",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "united-travelbank",
+          "merchants": [
+            "united"
+          ],
+          "name": "United TravelBank cash",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "ihg",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "any",
+          "id": "ihg",
+          "merchants": [
+            "ihg"
+          ],
+          "multiplier": 10
+        },
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "dining",
+            "gas",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "any",
+          "id": "travel-dining-gas",
+          "multiplier": 5
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "chase-ihg-premier",
+      "issuerID": "chase",
+      "kind": "personal",
+      "name": "IHG One Rewards Premier",
+      "network": "mastercard",
+      "perks": [
+        {
+          "id": "free-night",
+          "name": "Anniversary free night",
+          "symbol": "moon.stars.fill"
+        },
+        {
+          "id": "platinum",
+          "name": "Platinum Elite status",
+          "symbol": "star.fill"
+        },
+        {
+          "id": "fourth-night",
+          "name": "Fourth reward night free",
+          "symbol": "bed.double.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "IHG Premier",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "hotel",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 95,
+      "art": {
+        "accent": "#B84C16",
+        "colors": [
+          "#161B26",
+          "#1F2532",
+          "#2A3140"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "none",
+        "text": "#F2E9E1"
+      },
+      "baseMultiplier": 2,
+      "credits": [],
+      "currencyID": "marriott",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "any",
+          "id": "marriott",
+          "merchants": [
+            "marriott"
+          ],
+          "multiplier": 6
+        },
+        {
+          "annualCap": 6000,
+          "categories": [
+            "dining",
+            "gas",
+            "groceries"
+          ],
+          "channel": "any",
+          "id": "everyday",
+          "multiplier": 3
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "chase-marriott-boundless",
+      "issuerID": "chase",
+      "kind": "personal",
+      "name": "Marriott Bonvoy Boundless",
+      "network": "visa",
+      "perks": [
+        {
+          "id": "free-night",
+          "name": "Free night (up to 35,000 points) each year",
+          "symbol": "moon.stars.fill"
+        },
+        {
+          "id": "silver",
+          "name": "Silver Elite status",
+          "symbol": "star.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "Bonvoy Boundless",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "hotel",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 229,
+      "art": {
+        "accent": "#F9B612",
+        "colors": [
+          "#1D2B6B",
+          "#304CB2",
+          "#3D5BC4"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "diagonal",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 75,
+          "cadence": "annual",
+          "defaultValuePercent": 0.8,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "southwest",
+          "merchants": [
+            "southwest"
+          ],
+          "name": "Southwest travel credit",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "southwest",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "any",
+          "id": "southwest",
+          "merchants": [
+            "southwest"
+          ],
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "internetCable",
+            "phone",
+            "rideshare",
+            "streaming"
+          ],
+          "channel": "any",
+          "id": "everyday",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "chase-southwest-priority",
+      "issuerID": "chase",
+      "kind": "personal",
+      "name": "Southwest Rapid Rewards Priority",
+      "network": "visa",
+      "perks": [
+        {
+          "id": "anniversary",
+          "name": "7,500 points each anniversary",
+          "symbol": "gift.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "Southwest Priority",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "airline",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 895,
+      "art": {
+        "accent": "#7D838C",
+        "colors": [
+          "#AEB3BA",
+          "#D3D6DB",
+          "#E6E8EB"
+        ],
+        "finish": "polishedMetal",
+        "orientation": "horizontal",
+        "pattern": "grid",
+        "text": "#2B2F36"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 300,
+          "cadence": "semiannual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "hotel",
+          "name": "FHR and Hotel Collection credit",
+          "note": "Prepaid Fine Hotels + Resorts or The Hotel Collection (2+ nights) bookings on Amex Travel.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 200,
+          "cadence": "annual",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "airline",
+          "name": "Airline fee credit",
+          "note": "Incidental fees on the one airline you choose, not tickets.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 15,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "uber",
+          "merchants": [
+            "uber",
+            "uber-eats"
+          ],
+          "name": "Uber Cash",
+          "note": "Uber Cash for rides or Uber Eats in the US. December is $35.",
+          "periodOverrides": {
+            "12": 35
+          },
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 120,
+          "cadence": "annual",
+          "defaultValuePercent": 0.4,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "uber-one",
+          "merchants": [
+            "uber"
+          ],
+          "name": "Uber One membership",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 209,
+          "cadence": "annual",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "clear",
+          "merchants": [
+            "clear"
+          ],
+          "name": "CLEAR+ membership",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 100,
+          "cadence": "quarterly",
+          "defaultValuePercent": 0.55,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "resy",
+          "merchants": [
+            "resy"
+          ],
+          "name": "Resy dining credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 25,
+          "cadence": "monthly",
+          "categories": [
+            "streaming"
+          ],
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "entertainment",
+          "name": "Digital entertainment credit",
+          "note": "Select streaming and news subscriptions.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 75,
+          "cadence": "quarterly",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "lululemon",
+          "merchants": [
+            "lululemon"
+          ],
+          "name": "lululemon credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 12.95,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "walmart-plus",
+          "merchants": [
+            "walmart"
+          ],
+          "name": "Walmart+ membership",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 200,
+          "cadence": "annual",
+          "defaultValuePercent": 0.2,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "oura",
+          "merchants": [
+            "oura"
+          ],
+          "name": "Oura Ring credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 300,
+          "cadence": "annual",
+          "defaultValuePercent": 0.1,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "equinox",
+          "merchants": [
+            "equinox"
+          ],
+          "name": "Equinox credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "amex-mr",
+      "downgradeOptions": [
+        "amex-gold"
+      ],
+      "earnRules": [
+        {
+          "annualCap": 500000,
+          "categories": [
+            "airfare"
+          ],
+          "channel": "direct",
+          "id": "flights",
+          "multiplier": 5,
+          "note": "Flights booked directly with airlines or with Amex Travel."
+        },
+        {
+          "annualCap": 500000,
+          "categories": [
+            "airfare"
+          ],
+          "channel": "issuerPortal",
+          "id": "flights-portal",
+          "multiplier": 5
+        },
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "conditionNote": "Prepaid hotels on Amex Travel only.",
+          "id": "hotels-portal",
+          "multiplier": 5
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "amex-platinum",
+      "issuerID": "amex",
+      "kind": "personal",
+      "lastVerified": "2026-05-28",
+      "name": "The Platinum Card from American Express",
+      "network": "amex",
+      "perks": [
+        {
+          "id": "lounges",
+          "name": "Centurion Lounges and Global Lounge Collection",
+          "symbol": "sofa.fill"
+        },
+        {
+          "id": "hotel-status",
+          "name": "Hilton Gold and Marriott Gold status",
+          "symbol": "building.2.fill"
+        },
+        {
+          "id": "car-status",
+          "name": "Hertz, Avis and National status",
+          "symbol": "car.side.fill"
+        }
+      ],
+      "protections": [
+        {
+          "kind": "rentalCar",
+          "primary": false,
+          "summary": "Secondary car rental loss and damage cover."
+        },
+        {
+          "kind": "tripDelay",
+          "limit": 500,
+          "summary": "Delays over 6 hours: up to $500 a trip, two claims a year."
+        },
+        {
+          "kind": "tripCancellation",
+          "limit": 10000,
+          "summary": "Up to $10,000 per trip."
+        },
+        {
+          "kind": "cellPhone",
+          "limit": 800,
+          "summary": "Up to $800 a claim with a $50 deductible."
+        },
+        {
+          "kind": "purchaseProtection",
+          "limit": 10000,
+          "summary": "90 days, up to $10,000 per item."
+        },
+        {
+          "kind": "returnProtection",
+          "limit": 300,
+          "summary": "Up to $300 per item within 90 days."
+        },
+        {
+          "kind": "extendedWarranty",
+          "summary": "Adds a year to warranties of five years or less."
+        }
+      ],
+      "shortName": "Amex Platinum",
+      "sources": [
+        "https://www.americanexpress.com/us/credit-cards/card/platinum/"
+      ],
+      "status": "available",
+      "summary": "Huge credits, lounges and 5x on flights. Its credits only pay off if you'd have spent on them anyway.",
+      "tags": [
+        "travel",
+        "premium",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "researched"
+    },
+    {
+      "annualFee": 325,
+      "art": {
+        "accent": "#8A6A36",
+        "colors": [
+          "#B8925A",
+          "#CFAE74",
+          "#E3C48D"
+        ],
+        "finish": "brushedMetal",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#3A2A12"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 10,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "uber",
+          "merchants": [
+            "uber",
+            "uber-eats"
+          ],
+          "name": "Uber Cash",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 10,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "dining",
+          "merchants": [
+            "grubhub"
+          ],
+          "name": "Dining credit",
+          "note": "Grubhub and a few other partners.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 50,
+          "cadence": "semiannual",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "resy",
+          "merchants": [
+            "resy"
+          ],
+          "name": "Resy credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 7,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.4,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "dunkin",
+          "merchants": [
+            "dunkin"
+          ],
+          "name": "Dunkin' credit",
+          "resetBasis": "calendar"
+        }
+      ],
+      "currencyID": "amex-mr",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "annualCap": 50000,
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 4
+        },
+        {
+          "annualCap": 25000,
+          "categories": [
+            "groceries"
+          ],
+          "channel": "any",
+          "conditionNote": "US supermarkets only.",
+          "id": "groceries",
+          "multiplier": 4
+        },
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "direct",
+          "id": "flights",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "id": "hotels-portal",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "amex-gold",
+      "issuerID": "amex",
+      "kind": "personal",
+      "name": "American Express Gold Card",
+      "network": "amex",
+      "perks": [],
+      "protections": [
+        {
+          "kind": "purchaseProtection",
+          "limit": 10000,
+          "summary": "90 days, up to $10,000 per item."
+        },
+        {
+          "kind": "baggageDelay",
+          "summary": "Baggage insurance on common carriers."
+        }
+      ],
+      "shortName": "Amex Gold",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "dining",
+        "groceries",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 95,
+      "art": {
+        "accent": "#BFE0FF",
+        "colors": [
+          "#0F5EA8",
+          "#1A73C8",
+          "#3D8FE0"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "waves",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 7,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "disney",
+          "merchants": [
+            "disney-plus"
+          ],
+          "name": "Disney bundle credit",
+          "resetBasis": "calendar"
+        }
+      ],
+      "currencyID": "cash",
+      "downgradeOptions": [
+        "amex-blue-cash-everyday"
+      ],
+      "earnRules": [
+        {
+          "annualCap": 6000,
+          "categories": [
+            "groceries"
+          ],
+          "channel": "any",
+          "conditionNote": "US supermarkets only.",
+          "id": "groceries",
+          "multiplier": 6
+        },
+        {
+          "categories": [
+            "streaming"
+          ],
+          "channel": "any",
+          "id": "streaming",
+          "multiplier": 6
+        },
+        {
+          "categories": [
+            "gas",
+            "parkingTolls",
+            "rideshare",
+            "transit"
+          ],
+          "channel": "any",
+          "id": "gas-transit",
+          "multiplier": 3
+        }
+      ],
+      "firstYearFeeWaived": true,
+      "foreignTransactionFee": 2.7,
+      "id": "amex-blue-cash-preferred",
+      "issuerID": "amex",
+      "kind": "personal",
+      "name": "Blue Cash Preferred Card",
+      "network": "amex",
+      "perks": [],
+      "protections": [],
+      "shortName": "Blue Cash Preferred",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "cash back",
+        "groceries"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFFFFF",
+        "colors": [
+          "#5EAAD6",
+          "#6DB7D9",
+          "#9AD0EC"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "dots",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "cash",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "annualCap": 6000,
+          "categories": [
+            "groceries"
+          ],
+          "channel": "any",
+          "id": "groceries",
+          "multiplier": 3
+        },
+        {
+          "annualCap": 6000,
+          "categories": [
+            "onlineRetail"
+          ],
+          "channel": "any",
+          "id": "online",
+          "multiplier": 3
+        },
+        {
+          "annualCap": 6000,
+          "categories": [
+            "gas"
+          ],
+          "channel": "any",
+          "id": "gas",
+          "multiplier": 3
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 2.7,
+      "id": "amex-blue-cash-everyday",
+      "issuerID": "amex",
+      "kind": "personal",
+      "name": "Blue Cash Everyday Card",
+      "network": "amex",
+      "perks": [],
+      "protections": [],
+      "shortName": "Blue Cash Everyday",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "cash back",
+        "no annual fee"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFFFFF",
+        "colors": [
+          "#2F7FD2",
+          "#3A8DDE",
+          "#6AAEEA"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "waves",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "delta",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "any",
+          "id": "delta",
+          "merchants": [
+            "delta"
+          ],
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "amex-delta-blue",
+      "issuerID": "amex",
+      "kind": "personal",
+      "name": "Delta SkyMiles Blue",
+      "network": "amex",
+      "perks": [],
+      "protections": [],
+      "shortName": "Delta Blue",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "airline",
+        "no annual fee"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 150,
+      "art": {
+        "accent": "#6E4E1F",
+        "colors": [
+          "#A47A3C",
+          "#B58B49",
+          "#D0AA6A"
+        ],
+        "finish": "brushedMetal",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#2E2010"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 100,
+          "cadence": "annual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "delta-stays",
+          "name": "Delta Stays credit",
+          "resetBasis": "calendar"
+        }
+      ],
+      "currencyID": "delta",
+      "downgradeOptions": [
+        "amex-delta-blue"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "any",
+          "id": "delta",
+          "merchants": [
+            "delta"
+          ],
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "groceries"
+          ],
+          "channel": "any",
+          "id": "groceries",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": true,
+      "foreignTransactionFee": 0.0,
+      "id": "amex-delta-gold",
+      "issuerID": "amex",
+      "kind": "personal",
+      "name": "Delta SkyMiles Gold",
+      "network": "amex",
+      "perks": [
+        {
+          "id": "bag",
+          "name": "First checked bag free",
+          "symbol": "suitcase.rolling.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "Delta Gold",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "airline",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 350,
+      "art": {
+        "accent": "#5E6670",
+        "colors": [
+          "#8E949B",
+          "#9DA3AA",
+          "#BEC3C9"
+        ],
+        "finish": "brushedMetal",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#22262B"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 150,
+          "cadence": "annual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "delta-stays",
+          "name": "Delta Stays credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 10,
+          "cadence": "monthly",
+          "categories": [
+            "rideshare"
+          ],
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 10,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "resy",
+          "merchants": [
+            "resy"
+          ],
+          "name": "Resy credit",
+          "resetBasis": "calendar"
+        }
+      ],
+      "currencyID": "delta",
+      "downgradeOptions": [
+        "amex-delta-gold",
+        "amex-delta-blue"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare",
+            "hotels"
+          ],
+          "channel": "any",
+          "id": "delta",
+          "merchants": [
+            "delta"
+          ],
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "groceries"
+          ],
+          "channel": "any",
+          "id": "groceries",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "amex-delta-platinum",
+      "issuerID": "amex",
+      "kind": "personal",
+      "name": "Delta SkyMiles Platinum",
+      "network": "amex",
+      "perks": [
+        {
+          "id": "companion",
+          "name": "Companion certificate each renewal",
+          "symbol": "person.2.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "Delta Platinum",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "airline",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 650,
+      "art": {
+        "accent": "#9AA3AF",
+        "colors": [
+          "#23272E",
+          "#2A2E35",
+          "#3A3F48"
+        ],
+        "finish": "polishedMetal",
+        "orientation": "horizontal",
+        "pattern": "none",
+        "text": "#E8EBEF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 200,
+          "cadence": "annual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.3,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "delta-stays",
+          "name": "Delta Stays credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 10,
+          "cadence": "monthly",
+          "categories": [
+            "rideshare"
+          ],
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 20,
+          "cadence": "monthly",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": true,
+          "id": "resy",
+          "merchants": [
+            "resy"
+          ],
+          "name": "Resy credit",
+          "resetBasis": "calendar"
+        }
+      ],
+      "currencyID": "delta",
+      "downgradeOptions": [
+        "amex-delta-platinum",
+        "amex-delta-gold",
+        "amex-delta-blue"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "any",
+          "id": "delta",
+          "merchants": [
+            "delta"
+          ],
+          "multiplier": 3
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "amex-delta-reserve",
+      "issuerID": "amex",
+      "kind": "personal",
+      "name": "Delta SkyMiles Reserve",
+      "network": "amex",
+      "perks": [
+        {
+          "id": "sky-club",
+          "name": "Delta Sky Club access",
+          "symbol": "sofa.fill"
+        },
+        {
+          "id": "companion",
+          "name": "Companion certificate each renewal",
+          "symbol": "person.2.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "Delta Reserve",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "airline",
+        "premium",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 150,
+      "art": {
+        "accent": "#B7D0EE",
+        "colors": [
+          "#2C2F33",
+          "#33363B",
+          "#45494F"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "none",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 3,
+      "credits": [
+        {
+          "amount": 50,
+          "cadence": "quarterly",
+          "defaultValuePercent": 0.4,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "hilton",
+          "merchants": [
+            "hilton"
+          ],
+          "name": "Hilton credit",
+          "resetBasis": "calendar"
+        }
+      ],
+      "currencyID": "hilton",
+      "downgradeOptions": [
+        "amex-hilton-honors"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "any",
+          "id": "hilton",
+          "merchants": [
+            "hilton"
+          ],
+          "multiplier": 12
+        },
+        {
+          "categories": [
+            "dining",
+            "gas",
+            "groceries"
+          ],
+          "channel": "any",
+          "id": "everyday",
+          "multiplier": 6
+        },
+        {
+          "categories": [
+            "onlineRetail"
+          ],
+          "channel": "any",
+          "id": "online",
+          "multiplier": 4
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "amex-hilton-surpass",
+      "issuerID": "amex",
+      "kind": "personal",
+      "name": "Hilton Honors American Express Surpass",
+      "network": "amex",
+      "perks": [
+        {
+          "id": "gold",
+          "name": "Hilton Gold status",
+          "symbol": "star.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "Hilton Surpass",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "hotel",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFFFFF",
+        "colors": [
+          "#6F98BF",
+          "#7FA6C9",
+          "#A9C6E0"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "rings",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 3,
+      "credits": [],
+      "currencyID": "hilton",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "any",
+          "id": "hilton",
+          "merchants": [
+            "hilton"
+          ],
+          "multiplier": 7
+        },
+        {
+          "categories": [
+            "dining",
+            "gas",
+            "groceries"
+          ],
+          "channel": "any",
+          "id": "everyday",
+          "multiplier": 5
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "amex-hilton-honors",
+      "issuerID": "amex",
+      "kind": "personal",
+      "name": "Hilton Honors American Express Card",
+      "network": "amex",
+      "perks": [
+        {
+          "id": "silver",
+          "name": "Hilton Silver status",
+          "symbol": "star.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "Hilton Honors",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "hotel",
+        "no annual fee",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 595,
+      "art": {
+        "accent": "#A7B4C8",
+        "colors": [
+          "#151A24",
+          "#1A1F2B",
+          "#262D3D"
+        ],
+        "finish": "brushedMetal",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#EEF1F6"
+      },
+      "baseMultiplier": 1.5,
+      "credits": [
+        {
+          "amount": 300,
+          "cadence": "annual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.5,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "hotel",
+          "name": "Citi Travel hotel credit",
+          "note": "One stay of 2+ nights booked through Citi Travel.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 200,
+          "cadence": "annual",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "splurge",
+          "merchants": [
+            "american",
+            "bestbuy",
+            "stubhub"
+          ],
+          "name": "Splurge credit",
+          "note": "Up to two of 1stDibs, American Airlines, Best Buy, Future and Live Nation.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 100,
+          "cadence": "semiannual",
+          "defaultValuePercent": 0.2,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "blacklane",
+          "merchants": [
+            "blacklane"
+          ],
+          "name": "Blacklane credit",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "citi-ty",
+      "downgradeOptions": [
+        "citi-strata-premier",
+        "citi-double-cash",
+        "citi-custom-cash"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "carRental",
+            "entertainment",
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal-hotels",
+          "multiplier": 12,
+          "note": "Hotels, car rentals and attractions on Citi Travel."
+        },
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal-air",
+          "multiplier": 6
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "citi-nights",
+          "multiplier": 6,
+          "note": "Citi Nights: Friday and Saturday, 6 PM to 6 AM Eastern.",
+          "timeWindow": {
+            "durationHours": 12,
+            "startHour": 18,
+            "timeZoneID": "America/New_York",
+            "weekdays": [
+              6,
+              7
+            ]
+          }
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 3
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "citi-strata-elite",
+      "issuerID": "citi",
+      "kind": "personal",
+      "lastVerified": "2026-05-29",
+      "name": "Citi Strata Elite Card",
+      "network": "mastercard",
+      "perks": [
+        {
+          "id": "lounges",
+          "name": "Priority Pass and Admirals Club passes",
+          "symbol": "sofa.fill"
+        }
+      ],
+      "protections": [
+        {
+          "kind": "tripDelay",
+          "limit": 500,
+          "summary": "Trip delay cover through Mastercard."
+        },
+        {
+          "kind": "tripCancellation",
+          "summary": "Trip cancellation and interruption cover."
+        },
+        {
+          "kind": "lostLuggage",
+          "summary": "Lost or damaged luggage cover."
+        },
+        {
+          "kind": "purchaseProtection",
+          "summary": "Mastercard purchase protection."
+        }
+      ],
+      "shortName": "Strata Elite",
+      "sources": [
+        "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+        "https://www.citi.com/credit-cards/credit-card-rewards/citi-strata-elite-benefits"
+      ],
+      "status": "available",
+      "summary": "Huge multipliers if you book through Citi Travel, and 6x on dinner out on Friday and Saturday nights.",
+      "tags": [
+        "travel",
+        "premium",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "researched"
+    },
+    {
+      "annualFee": 95,
+      "art": {
+        "accent": "#8FB4E8",
+        "colors": [
+          "#0E1F3D",
+          "#13284D",
+          "#1C3966"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 100,
+          "cadence": "annual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.4,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "hotel",
+          "name": "Annual hotel savings",
+          "note": "$500+ hotel stay on Citi Travel.",
+          "resetBasis": "calendar"
+        }
+      ],
+      "currencyID": "citi-ty",
+      "downgradeOptions": [
+        "citi-double-cash",
+        "citi-custom-cash"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "carRental",
+            "entertainment",
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal",
+          "multiplier": 10
+        },
+        {
+          "categories": [
+            "airfare",
+            "dining",
+            "evCharging",
+            "gas",
+            "groceries",
+            "hotels"
+          ],
+          "channel": "any",
+          "id": "3x",
+          "multiplier": 3
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "citi-strata-premier",
+      "issuerID": "citi",
+      "kind": "personal",
+      "name": "Citi Strata Premier Card",
+      "network": "mastercard",
+      "perks": [],
+      "protections": [],
+      "shortName": "Strata Premier",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "travel",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#BEE6F4",
+        "colors": [
+          "#165B74",
+          "#1C6E8C",
+          "#2C8FB0"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "diagonal",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 2,
+      "credits": [],
+      "currencyID": "citi-ty",
+      "downgradeOptions": [],
+      "earnRules": [],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 3,
+      "id": "citi-double-cash",
+      "issuerID": "citi",
+      "kind": "personal",
+      "name": "Citi Double Cash Card",
+      "network": "mastercard",
+      "perks": [],
+      "protections": [],
+      "shortName": "Double Cash",
+      "sources": [],
+      "status": "available",
+      "summary": "2% on everything (1% when you buy, 1% when you pay).",
+      "tags": [
+        "cash back",
+        "no annual fee"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#C5F2EE",
+        "colors": [
+          "#156B66",
+          "#1B7F79",
+          "#2AA39B"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "grid",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "citi-ty",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "annualCap": 6000,
+          "categories": [
+            "dining",
+            "drugstores",
+            "entertainment",
+            "fitness",
+            "gas",
+            "groceries",
+            "homeImprovement",
+            "streaming",
+            "transit"
+          ],
+          "channel": "any",
+          "conditionNote": "5x only on your top eligible category each billing cycle, up to $500.",
+          "id": "top-category",
+          "multiplier": 5
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 3,
+      "id": "citi-custom-cash",
+      "issuerID": "citi",
+      "kind": "personal",
+      "name": "Citi Custom Cash Card",
+      "network": "mastercard",
+      "perks": [],
+      "protections": [],
+      "shortName": "Custom Cash",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "cash back",
+        "no annual fee"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 99,
+      "art": {
+        "accent": "#D0DAE0",
+        "colors": [
+          "#4A4F5C",
+          "#5D6473",
+          "#9E1B32"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "diagonal",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "aa",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "any",
+          "id": "american",
+          "merchants": [
+            "american"
+          ],
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "dining"
+          ],
+          "channel": "any",
+          "id": "dining",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "gas"
+          ],
+          "channel": "any",
+          "id": "gas",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": true,
+      "foreignTransactionFee": 0.0,
+      "id": "citi-aa-platinum-select",
+      "issuerID": "citi",
+      "kind": "personal",
+      "lastVerified": "2026-05-30",
+      "name": "Citi / AAdvantage Platinum Select",
+      "network": "mastercard",
+      "perks": [
+        {
+          "id": "bag",
+          "name": "First checked bag free on domestic AA trips",
+          "symbol": "suitcase.rolling.fill"
+        },
+        {
+          "id": "boarding",
+          "name": "Preferred boarding",
+          "symbol": "figure.walk"
+        },
+        {
+          "id": "inflight",
+          "name": "25% off inflight food and drink",
+          "symbol": "cup.and.saucer.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "AAdvantage Platinum",
+      "sources": [
+        "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/"
+      ],
+      "status": "available",
+      "tags": [
+        "airline",
+        "No foreign transaction fees"
+      ],
+      "verification": "researched",
+      "welcomeOffer": {
+        "bonus": 50000,
+        "months": 3,
+        "note": "Public offer seen 2026-05-30. Not available if you had this card's bonus in the last 48 months.",
+        "spendRequired": 2500
+      }
+    },
+    {
+      "annualFee": 395,
+      "art": {
+        "accent": "#9FB3C8",
+        "colors": [
+          "#16202D",
+          "#1B2533",
+          "#28364A"
+        ],
+        "finish": "brushedMetal",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#E6EDF5"
+      },
+      "baseMultiplier": 2,
+      "credits": [
+        {
+          "amount": 300,
+          "cadence": "annual",
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.7,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "travel",
+          "name": "Capital One Travel credit",
+          "note": "Bookings through Capital One Travel.",
+          "resetBasis": "cardmemberYear"
+        },
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "capitalone-miles",
+      "downgradeOptions": [
+        "capitalone-venture"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "carRental",
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal-hotels",
+          "multiplier": 10
+        },
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal-air",
+          "multiplier": 5
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "capitalone-venture-x",
+      "issuerID": "capitalone",
+      "kind": "personal",
+      "name": "Capital One Venture X",
+      "network": "visa",
+      "perks": [
+        {
+          "id": "anniversary",
+          "name": "10,000 miles each anniversary",
+          "symbol": "gift.fill"
+        },
+        {
+          "id": "priority-pass",
+          "name": "Priority Pass lounges",
+          "symbol": "sofa.fill"
+        }
+      ],
+      "protections": [
+        {
+          "kind": "rentalCar",
+          "primary": true,
+          "summary": "Primary rental car cover."
+        },
+        {
+          "kind": "tripDelay",
+          "limit": 500,
+          "summary": "Delays over 6 hours: up to $500."
+        },
+        {
+          "kind": "cellPhone",
+          "limit": 800,
+          "summary": "Up to $800 a claim with a $50 deductible."
+        }
+      ],
+      "shortName": "Venture X",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "travel",
+        "premium",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 95,
+      "art": {
+        "accent": "#C2CFDF",
+        "colors": [
+          "#26324A",
+          "#2D3A4D",
+          "#3C4D66"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "topography",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 2,
+      "credits": [
+        {
+          "amount": 120,
+          "cadence": "everyFourYears",
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "global-entry",
+          "name": "Global Entry or TSA PreCheck",
+          "note": "Pays the application fee once every four years.",
+          "resetBasis": "cardmemberYear"
+        }
+      ],
+      "currencyID": "capitalone-miles",
+      "downgradeOptions": [
+        "capitalone-quicksilver"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "carRental",
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal",
+          "multiplier": 5
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "capitalone-venture",
+      "issuerID": "capitalone",
+      "kind": "personal",
+      "name": "Capital One Venture",
+      "network": "visa",
+      "perks": [],
+      "protections": [],
+      "shortName": "Venture",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "travel",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFE1CC",
+        "colors": [
+          "#A44A24",
+          "#B4532A",
+          "#D9773E"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "waves",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "cash",
+      "downgradeOptions": [
+        "capitalone-quicksilver"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "dining",
+            "entertainment",
+            "streaming"
+          ],
+          "channel": "any",
+          "id": "food-fun",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "groceries"
+          ],
+          "channel": "any",
+          "conditionNote": "Not Walmart or Target.",
+          "id": "groceries",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "carRental",
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "id": "portal",
+          "multiplier": 5
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "capitalone-savor",
+      "issuerID": "capitalone",
+      "kind": "personal",
+      "name": "Capital One Savor",
+      "network": "mastercard",
+      "perks": [],
+      "protections": [],
+      "shortName": "Savor",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "cash back",
+        "no annual fee",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#5F6773",
+        "colors": [
+          "#8F98A4",
+          "#A5ADB8",
+          "#C7CDD5"
+        ],
+        "finish": "polishedMetal",
+        "orientation": "horizontal",
+        "pattern": "none",
+        "text": "#1E232A"
+      },
+      "baseMultiplier": 1.5,
+      "credits": [],
+      "currencyID": "cash",
+      "downgradeOptions": [],
+      "earnRules": [],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "capitalone-quicksilver",
+      "issuerID": "capitalone",
+      "kind": "personal",
+      "name": "Capital One Quicksilver",
+      "network": "mastercard",
+      "perks": [],
+      "protections": [],
+      "shortName": "Quicksilver",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "cash back",
+        "no annual fee",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 495,
+      "art": {
+        "accent": "#5E636A",
+        "colors": [
+          "#8D9299",
+          "#A9AEB4",
+          "#C4C8CD"
+        ],
+        "finish": "polishedMetal",
+        "orientation": "horizontal",
+        "pattern": "rings",
+        "text": "#1F2226"
+      },
+      "baseMultiplier": 2,
+      "credits": [
+        {
+          "amount": 200,
+          "cadence": "annual",
+          "categories": [
+            "everythingElse"
+          ],
+          "defaultValuePercent": 0.6,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "bilt-cash",
+          "name": "Bilt Cash",
+          "note": "Bilt Cash for use in the Bilt app.",
+          "resetBasis": "calendar"
+        },
+        {
+          "amount": 200,
+          "cadence": "semiannual",
+          "categories": [
+            "hotels"
+          ],
+          "channel": "issuerPortal",
+          "defaultValuePercent": 0.4,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "hotel",
+          "name": "Bilt hotel credit",
+          "resetBasis": "calendar"
+        }
+      ],
+      "currencyID": "bilt",
+      "downgradeOptions": [
+        "bilt-obsidian",
+        "bilt-blue"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "rent"
+          ],
+          "channel": "any",
+          "conditionNote": "Up to 1.25x on rent or mortgage, depending on how much you spend on everyday purchases that month.",
+          "id": "rent",
+          "multiplier": 1.25
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "bilt-palladium",
+      "issuerID": "bilt",
+      "kind": "personal",
+      "lastVerified": "2026-05-29",
+      "name": "Bilt Palladium Card",
+      "network": "mastercard",
+      "perks": [
+        {
+          "id": "priority-pass",
+          "name": "Priority Pass lounges",
+          "symbol": "sofa.fill"
+        },
+        {
+          "id": "gold",
+          "name": "Bilt Gold status in the first year",
+          "symbol": "star.fill"
+        }
+      ],
+      "protections": [
+        {
+          "kind": "tripDelay",
+          "summary": "Trip delay cover."
+        },
+        {
+          "kind": "rentalCar",
+          "summary": "Rental car cover."
+        },
+        {
+          "kind": "cellPhone",
+          "summary": "Cell phone protection."
+        }
+      ],
+      "shortName": "Bilt Palladium",
+      "sources": [
+        "https://www.bilt.com/card",
+        "https://www.biltrewards.com/terms/bilt-card-offer-terms"
+      ],
+      "status": "available",
+      "tags": [
+        "rent",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "researched",
+      "welcomeOffer": {
+        "bonus": 50000,
+        "months": 3,
+        "note": "Plus $300 Bilt Cash and Gold status. Rent payments don't count toward the spend (terms as of 2026-04-30).",
+        "spendRequired": 4000
+      }
+    },
+    {
+      "annualFee": 95,
+      "art": {
+        "accent": "#6B7280",
+        "colors": [
+          "#0B0C0F",
+          "#0E0F12",
+          "#1C1E24"
+        ],
+        "finish": "matte",
+        "orientation": "horizontal",
+        "pattern": "topography",
+        "text": "#E5E7EB"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "bilt",
+      "downgradeOptions": [
+        "bilt-blue"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "dining",
+            "groceries"
+          ],
+          "channel": "any",
+          "conditionNote": "3x on dining or groceries, whichever you choose.",
+          "id": "dining-or-groceries",
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "hotels",
+            "parkingTolls",
+            "rideshare",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "any",
+          "id": "travel",
+          "multiplier": 2
+        },
+        {
+          "categories": [
+            "rent"
+          ],
+          "channel": "any",
+          "conditionNote": "Rent earning depends on everyday spend that month.",
+          "id": "rent",
+          "multiplier": 1
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "bilt-obsidian",
+      "issuerID": "bilt",
+      "kind": "personal",
+      "name": "Bilt Obsidian Card",
+      "network": "mastercard",
+      "perks": [],
+      "protections": [],
+      "shortName": "Bilt Obsidian",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "rent",
+        "transferable",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#C7D5FF",
+        "colors": [
+          "#1A44C2",
+          "#1E4FD8",
+          "#4A74F0"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "bilt",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "rent"
+          ],
+          "channel": "any",
+          "conditionNote": "Rent earning depends on everyday spend that month.",
+          "id": "rent",
+          "multiplier": 1
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "bilt-blue",
+      "issuerID": "bilt",
+      "kind": "personal",
+      "name": "Bilt Blue Card",
+      "network": "mastercard",
+      "perks": [],
+      "protections": [],
+      "shortName": "Bilt Blue",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "rent",
+        "no annual fee",
+        "transferable"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#D71E28",
+        "colors": [
+          "#1B1F24",
+          "#1F2329",
+          "#2E343C"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "diagonal",
+        "text": "#F4F4F5"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "wf-rewards",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare",
+            "carRental",
+            "cruises",
+            "dining",
+            "evCharging",
+            "gas",
+            "hotels",
+            "parkingTolls",
+            "phone",
+            "rideshare",
+            "streaming",
+            "transit",
+            "travelOther"
+          ],
+          "channel": "any",
+          "id": "3x",
+          "multiplier": 3
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "wf-autograph",
+      "issuerID": "wellsfargo",
+      "kind": "personal",
+      "lastVerified": "2026-05-29",
+      "name": "Wells Fargo Autograph Card",
+      "network": "visa",
+      "perks": [],
+      "protections": [
+        {
+          "kind": "cellPhone",
+          "limit": 600,
+          "summary": "Up to $600 a claim with a $25 deductible when you pay your phone bill with the card."
+        }
+      ],
+      "shortName": "Autograph",
+      "sources": [
+        "https://creditcards.wellsfargo.com/autograph-visa-credit-card/"
+      ],
+      "status": "available",
+      "tags": [
+        "no annual fee",
+        "everyday",
+        "No foreign transaction fees"
+      ],
+      "verification": "researched",
+      "welcomeOffer": {
+        "bonus": 20000,
+        "months": 3,
+        "note": "Public offer seen 2026-05-29.",
+        "spendRequired": 1000
+      }
+    },
+    {
+      "annualFee": 95,
+      "art": {
+        "accent": "#D71E28",
+        "colors": [
+          "#17243A",
+          "#1C2A3F",
+          "#2B3D59"
+        ],
+        "finish": "brushedMetal",
+        "orientation": "horizontal",
+        "pattern": "lines",
+        "text": "#F1F3F6"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [
+        {
+          "amount": 50,
+          "cadence": "annual",
+          "categories": [
+            "airfare"
+          ],
+          "defaultValuePercent": 0.8,
+          "earnsPointsOnCreditedPortion": true,
+          "enrollmentRequired": false,
+          "id": "airline",
+          "name": "Airline credit",
+          "resetBasis": "calendar"
+        }
+      ],
+      "currencyID": "wf-rewards",
+      "downgradeOptions": [
+        "wf-autograph",
+        "wf-active-cash"
+      ],
+      "earnRules": [
+        {
+          "categories": [
+            "hotels"
+          ],
+          "channel": "any",
+          "id": "hotels",
+          "multiplier": 5
+        },
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "any",
+          "id": "airfare",
+          "multiplier": 4
+        },
+        {
+          "categories": [
+            "carRental",
+            "cruises",
+            "dining",
+            "travelOther"
+          ],
+          "channel": "any",
+          "id": "travel-dining",
+          "multiplier": 3
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "wf-autograph-journey",
+      "issuerID": "wellsfargo",
+      "kind": "personal",
+      "name": "Wells Fargo Autograph Journey",
+      "network": "visa",
+      "perks": [],
+      "protections": [],
+      "shortName": "Autograph Journey",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "travel",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFCD41",
+        "colors": [
+          "#5E1720",
+          "#7A1F2B",
+          "#A3303F"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "dots",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 2,
+      "credits": [],
+      "currencyID": "wf-rewards",
+      "downgradeOptions": [],
+      "earnRules": [],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 3,
+      "id": "wf-active-cash",
+      "issuerID": "wellsfargo",
+      "kind": "personal",
+      "name": "Wells Fargo Active Cash",
+      "network": "visa",
+      "perks": [],
+      "protections": [],
+      "shortName": "Active Cash",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "cash back",
+        "no annual fee"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#A1A1A6",
+        "colors": [
+          "#D9D9D9",
+          "#E8E8E8",
+          "#F5F5F5"
+        ],
+        "finish": "polishedMetal",
+        "orientation": "horizontal",
+        "pattern": "none",
+        "text": "#6E6E73"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "cash",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "everythingElse"
+          ],
+          "channel": "any",
+          "id": "apple",
+          "merchants": [
+            "apple"
+          ],
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "dining",
+            "gas",
+            "groceries",
+            "rideshare"
+          ],
+          "channel": "any",
+          "conditionNote": "2% only when you pay with Apple Pay.",
+          "id": "apple-pay",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "apple-card",
+      "issuerID": "apple",
+      "kind": "personal",
+      "name": "Apple Card",
+      "network": "mastercard",
+      "perks": [],
+      "protections": [],
+      "shortName": "Apple Card",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "cash back",
+        "no annual fee",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFD5DC",
+        "colors": [
+          "#8B0D22",
+          "#A80F29",
+          "#C41230"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "waves",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "cash",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "annualCap": 10000,
+          "categories": [
+            "dining",
+            "drugstores",
+            "evCharging",
+            "gas",
+            "homeImprovement",
+            "onlineRetail",
+            "travelOther"
+          ],
+          "channel": "any",
+          "conditionNote": "3% in the one category you choose; 3% and 2% share a $2,500 quarterly cap.",
+          "id": "choice",
+          "multiplier": 3
+        },
+        {
+          "annualCap": 10000,
+          "categories": [
+            "groceries",
+            "wholesaleClubs"
+          ],
+          "channel": "any",
+          "id": "groceries",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 3,
+      "id": "bofa-customized-cash",
+      "issuerID": "bofa",
+      "kind": "personal",
+      "name": "Bank of America Customized Cash Rewards",
+      "network": "visa",
+      "perks": [],
+      "protections": [],
+      "shortName": "Customized Cash",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "cash back",
+        "no annual fee"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 0,
+      "art": {
+        "accent": "#FFFFFF",
+        "colors": [
+          "#F26B21",
+          "#F58A3F",
+          "#F7A35C"
+        ],
+        "finish": "frosted",
+        "orientation": "horizontal",
+        "pattern": "rings",
+        "text": "#2A1407"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "cash",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "annualCap": 6000,
+          "categories": [
+            "everythingElse"
+          ],
+          "channel": "any",
+          "conditionNote": "5% on quarterly categories you activate, up to $1,500 a quarter.",
+          "id": "rotating",
+          "multiplier": 5
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "discover-it",
+      "issuerID": "discover",
+      "kind": "personal",
+      "name": "Discover it Cash Back",
+      "network": "discover",
+      "perks": [],
+      "protections": [],
+      "shortName": "Discover it",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "cash back",
+        "no annual fee",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    },
+    {
+      "annualFee": 95,
+      "art": {
+        "accent": "#5BC0BE",
+        "colors": [
+          "#0B2545",
+          "#13315C",
+          "#1F4E79"
+        ],
+        "finish": "gloss",
+        "orientation": "horizontal",
+        "pattern": "topography",
+        "text": "#FFFFFF"
+      },
+      "baseMultiplier": 1.0,
+      "credits": [],
+      "currencyID": "atmos",
+      "downgradeOptions": [],
+      "earnRules": [
+        {
+          "categories": [
+            "airfare"
+          ],
+          "channel": "any",
+          "id": "alaska",
+          "merchants": [
+            "alaska"
+          ],
+          "multiplier": 3
+        },
+        {
+          "categories": [
+            "evCharging",
+            "gas",
+            "rideshare",
+            "transit"
+          ],
+          "channel": "any",
+          "id": "gas-transit",
+          "multiplier": 2
+        }
+      ],
+      "firstYearFeeWaived": false,
+      "foreignTransactionFee": 0.0,
+      "id": "atmos-ascent",
+      "issuerID": "bankofamerica-atmos",
+      "kind": "personal",
+      "name": "Atmos Rewards Ascent Visa",
+      "network": "visa",
+      "perks": [
+        {
+          "id": "bag",
+          "name": "Free checked bag",
+          "symbol": "suitcase.rolling.fill"
+        },
+        {
+          "id": "companion",
+          "name": "Companion fare each year",
+          "symbol": "person.2.fill"
+        }
+      ],
+      "protections": [],
+      "shortName": "Atmos Ascent",
+      "sources": [],
+      "status": "available",
+      "tags": [
+        "airline",
+        "No foreign transaction fees"
+      ],
+      "verification": "unverified"
+    }
+  ],
+  "disclaimer": "PointApp's card details come from issuers' public pages and general knowledge. Terms, credits, transfer partners and offers change often and can depend on you, so check the issuer before you apply, book or transfer. PointApp isn't affiliated with any bank or loyalty programme, and nothing here is financial advice.",
+  "generatedAt": "2026-11-29",
+  "issuerRules": [
+    {
+      "confidence": "community",
+      "count": {
+        "scope": "allIssuersPersonal",
+        "threshold": 5,
+        "windowMonths": 24
+      },
+      "id": "chase-5-24",
+      "issuerID": "chase",
+      "name": "5/24",
+      "summary": "Chase usually declines new cards if you've opened five or more personal cards from any bank in the past 24 months."
+    },
+    {
+      "confidence": "official",
+      "id": "amex-once-per-lifetime",
+      "issuerID": "amex",
+      "name": "Once per lifetime",
+      "summary": "Amex's welcome offers are usually one per card per lifetime, and it may not offer one if you've had related cards. Check the offer's terms."
+    },
+    {
+      "confidence": "official",
+      "id": "citi-48-month",
+      "issuerID": "citi",
+      "lastVerified": "2026-05-30",
+      "name": "48-month bonus rule",
+      "summary": "Citi bonuses aren't available if you got that card's bonus, or converted into it, in the past 48 months."
+    },
+    {
+      "confidence": "community",
+      "count": {
+        "scope": "sameIssuer",
+        "threshold": 1,
+        "windowMonths": 6
+      },
+      "id": "capitalone-6-month",
+      "issuerID": "capitalone",
+      "name": "About one card per six months",
+      "summary": "Capital One tends to approve about one new personal card every six months."
+    },
+    {
+      "confidence": "official",
+      "count": {
+        "scope": "sameIssuer",
+        "threshold": 1,
+        "windowMonths": 4
+      },
+      "id": "wellsfargo-4-month",
+      "issuerID": "wellsfargo",
+      "lastVerified": "2026-05-29",
+      "name": "Four-month rule",
+      "summary": "You may not qualify for another Wells Fargo consumer card if you opened one in the last 4 months, or for a bonus on a card you've had in the last 48 months."
+    },
+    {
+      "confidence": "community",
+      "count": {
+        "scope": "sameIssuer",
+        "threshold": 3,
+        "windowMonths": 12
+      },
+      "id": "bofa-2-3-4",
+      "issuerID": "bofa",
+      "name": "2/3/4",
+      "summary": "Bank of America tends to approve at most two new cards in two months, three in a year and four in two years."
+    }
+  ],
+  "issuers": [
+    {
+      "color": "#117ACA",
+      "id": "chase",
+      "name": "Chase",
+      "portalName": "Chase Travel",
+      "website": "https://creditcards.chase.com"
+    },
+    {
+      "color": "#006FCF",
+      "id": "amex",
+      "name": "American Express",
+      "portalName": "Amex Travel",
+      "website": "https://www.americanexpress.com"
+    },
+    {
+      "color": "#056DAE",
+      "id": "citi",
+      "name": "Citi",
+      "portalName": "Citi Travel",
+      "website": "https://www.citi.com/credit-cards"
+    },
+    {
+      "color": "#D03027",
+      "id": "capitalone",
+      "name": "Capital One",
+      "portalName": "Capital One Travel",
+      "website": "https://www.capitalone.com/credit-cards"
+    },
+    {
+      "color": "#1A1A1A",
+      "id": "bilt",
+      "name": "Bilt",
+      "portalName": "Bilt Travel",
+      "website": "https://www.bilt.com"
+    },
+    {
+      "color": "#D71E28",
+      "id": "wellsfargo",
+      "name": "Wells Fargo",
+      "website": "https://creditcards.wellsfargo.com"
+    },
+    {
+      "color": "#E31837",
+      "id": "bofa",
+      "name": "Bank of America",
+      "website": "https://www.bankofamerica.com/credit-cards"
+    },
+    {
+      "color": "#1D1D1F",
+      "id": "apple",
+      "name": "Apple",
+      "website": "https://www.apple.com/apple-card"
+    },
+    {
+      "color": "#FF6000",
+      "id": "discover",
+      "name": "Discover",
+      "website": "https://www.discover.com"
+    },
+    {
+      "color": "#01426A",
+      "id": "bankofamerica-atmos",
+      "name": "Bank of America (Atmos)",
+      "website": "https://www.bankofamerica.com"
+    }
+  ],
+  "merchants": [
+    {
+      "defaultCategory": "rideshare",
+      "id": "lyft",
+      "name": "Lyft",
+      "symbol": "car.fill"
+    },
+    {
+      "defaultCategory": "rideshare",
+      "id": "uber",
+      "name": "Uber",
+      "symbol": "car.fill"
+    },
+    {
+      "defaultCategory": "dining",
+      "id": "uber-eats",
+      "name": "Uber Eats",
+      "symbol": "takeoutbag.and.cup.and.straw.fill"
+    },
+    {
+      "defaultCategory": "dining",
+      "id": "doordash",
+      "name": "DoorDash",
+      "symbol": "takeoutbag.and.cup.and.straw.fill"
+    },
+    {
+      "defaultCategory": "dining",
+      "id": "grubhub",
+      "name": "Grubhub",
+      "symbol": "takeoutbag.and.cup.and.straw.fill"
+    },
+    {
+      "defaultCategory": "dining",
+      "id": "resy",
+      "name": "Resy restaurant",
+      "symbol": "fork.knife.circle.fill"
+    },
+    {
+      "defaultCategory": "dining",
+      "id": "opentable",
+      "name": "OpenTable restaurant",
+      "symbol": "fork.knife.circle.fill"
+    },
+    {
+      "defaultCategory": "dining",
+      "id": "dunkin",
+      "name": "Dunkin'",
+      "symbol": "cup.and.saucer.fill"
+    },
+    {
+      "defaultCategory": "groceries",
+      "id": "instacart",
+      "name": "Instacart",
+      "symbol": "basket.fill"
+    },
+    {
+      "defaultCategory": "everythingElse",
+      "id": "walmart",
+      "name": "Walmart",
+      "symbol": "cart.fill"
+    },
+    {
+      "defaultCategory": "everythingElse",
+      "id": "lululemon",
+      "name": "lululemon",
+      "symbol": "tshirt.fill"
+    },
+    {
+      "defaultCategory": "fitness",
+      "id": "equinox",
+      "name": "Equinox",
+      "symbol": "dumbbell.fill"
+    },
+    {
+      "defaultCategory": "fitness",
+      "id": "peloton",
+      "name": "Peloton",
+      "symbol": "figure.indoor.cycle"
+    },
+    {
+      "defaultCategory": "everythingElse",
+      "id": "oura",
+      "name": "Oura",
+      "symbol": "circle.circle.fill"
+    },
+    {
+      "defaultCategory": "travelOther",
+      "id": "clear",
+      "name": "CLEAR",
+      "symbol": "person.badge.shield.checkmark.fill"
+    },
+    {
+      "defaultCategory": "entertainment",
+      "id": "stubhub",
+      "name": "StubHub",
+      "symbol": "ticket.fill"
+    },
+    {
+      "defaultCategory": "rideshare",
+      "id": "blacklane",
+      "name": "Blacklane",
+      "symbol": "car.rear.fill"
+    },
+    {
+      "defaultCategory": "everythingElse",
+      "id": "bestbuy",
+      "name": "Best Buy",
+      "symbol": "tv.fill"
+    },
+    {
+      "defaultCategory": "onlineRetail",
+      "id": "amazon",
+      "name": "Amazon",
+      "symbol": "shippingbox.fill"
+    },
+    {
+      "defaultCategory": "wholesaleClubs",
+      "id": "costco",
+      "name": "Costco",
+      "symbol": "building.2.fill"
+    },
+    {
+      "defaultCategory": "everythingElse",
+      "id": "apple",
+      "name": "Apple",
+      "symbol": "applelogo"
+    },
+    {
+      "defaultCategory": "streaming",
+      "id": "netflix",
+      "name": "Netflix",
+      "symbol": "play.tv.fill"
+    },
+    {
+      "defaultCategory": "streaming",
+      "id": "spotify",
+      "name": "Spotify",
+      "symbol": "music.note"
+    },
+    {
+      "defaultCategory": "streaming",
+      "id": "disney-plus",
+      "name": "Disney+",
+      "symbol": "play.rectangle.fill"
+    },
+    {
+      "defaultCategory": "airfare",
+      "id": "united",
+      "name": "United Airlines",
+      "symbol": "airplane"
+    },
+    {
+      "defaultCategory": "airfare",
+      "id": "american",
+      "name": "American Airlines",
+      "symbol": "airplane"
+    },
+    {
+      "defaultCategory": "airfare",
+      "id": "delta",
+      "name": "Delta Air Lines",
+      "symbol": "airplane"
+    },
+    {
+      "defaultCategory": "airfare",
+      "id": "alaska",
+      "name": "Alaska or Hawaiian Airlines",
+      "symbol": "airplane"
+    },
+    {
+      "defaultCategory": "airfare",
+      "id": "southwest",
+      "name": "Southwest Airlines",
+      "symbol": "airplane"
+    },
+    {
+      "defaultCategory": "hotels",
+      "id": "hyatt",
+      "name": "Hyatt hotels",
+      "symbol": "bed.double.fill"
+    },
+    {
+      "defaultCategory": "hotels",
+      "id": "marriott",
+      "name": "Marriott hotels",
+      "symbol": "bed.double.fill"
+    },
+    {
+      "defaultCategory": "hotels",
+      "id": "hilton",
+      "name": "Hilton hotels",
+      "symbol": "bed.double.fill"
+    },
+    {
+      "defaultCategory": "hotels",
+      "id": "ihg",
+      "name": "IHG hotels",
+      "symbol": "bed.double.fill"
+    },
+    {
+      "defaultCategory": "hotels",
+      "id": "renowned-hotels",
+      "name": "Renowned Hotels (United)",
+      "symbol": "bed.double.fill"
+    },
+    {
+      "defaultCategory": "carRental",
+      "id": "avis",
+      "name": "Avis or Budget",
+      "symbol": "car.side.fill"
+    },
+    {
+      "defaultCategory": "airfare",
+      "id": "jsx",
+      "name": "JSX",
+      "symbol": "airplane.circle.fill"
+    },
+    {
+      "defaultCategory": "dining",
+      "id": "bilt-dining",
+      "name": "Bilt Dining restaurant",
+      "symbol": "fork.knife.circle.fill"
+    }
+  ],
+  "programs": [
+    {
+      "art": {
+        "colors": [
+          "#0B3D91",
+          "#006FCF",
+          "#5AA9E6",
+          "#0A2A66",
+          "#1E88E5",
+          "#9FD3FF"
+        ],
+        "glyph": "building.columns.fill",
+        "motif": "grid"
+      },
+      "defaultCentsPerPoint": 2.0,
+      "id": "amex-mr",
+      "kind": "transferable",
+      "name": "American Express Membership Rewards",
+      "owner": "amex",
+      "shortName": "Membership Rewards",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#0B2E59",
+          "#117ACA",
+          "#5DADE2",
+          "#06203F",
+          "#2C7BE5",
+          "#A3D5FF"
+        ],
+        "glyph": "square.grid.3x3.fill",
+        "motif": "grid"
+      },
+      "defaultCentsPerPoint": 2.05,
+      "id": "chase-ur",
+      "kind": "transferable",
+      "name": "Chase Ultimate Rewards",
+      "owner": "chase",
+      "shortName": "Ultimate Rewards",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#002D72",
+          "#056DAE",
+          "#00B3E3",
+          "#001F4F",
+          "#3A8DDE",
+          "#8FD7F2"
+        ],
+        "glyph": "sparkles",
+        "motif": "grid"
+      },
+      "defaultCentsPerPoint": 1.9,
+      "id": "citi-ty",
+      "kind": "transferable",
+      "name": "Citi ThankYou Rewards",
+      "note": "No-fee Citi cards transfer at lower ratios to fewer partners unless you also hold a Strata card.",
+      "owner": "citi",
+      "shortName": "ThankYou",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#004977",
+          "#D03027",
+          "#6BA5D7",
+          "#00253E",
+          "#E2554E",
+          "#A9CCE8"
+        ],
+        "glyph": "mountain.2.fill",
+        "motif": "grid"
+      },
+      "defaultCentsPerPoint": 1.85,
+      "id": "capitalone-miles",
+      "kind": "transferable",
+      "name": "Capital One Miles",
+      "owner": "capitalone",
+      "shortName": "Capital One Miles",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#111111",
+          "#3A3A3A",
+          "#9A9A9A",
+          "#000000",
+          "#5E5E5E",
+          "#D0D0D0"
+        ],
+        "glyph": "house.lodge.fill",
+        "motif": "grid"
+      },
+      "defaultCentsPerPoint": 2.1,
+      "id": "bilt",
+      "kind": "transferable",
+      "name": "Bilt Rewards",
+      "owner": "bilt",
+      "shortName": "Bilt",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#7A0019",
+          "#D71E28",
+          "#FFCD41",
+          "#4A000F",
+          "#E85A3A",
+          "#FFE08A"
+        ],
+        "glyph": "rosette",
+        "motif": "grid"
+      },
+      "defaultCentsPerPoint": 1.0,
+      "id": "wf-rewards",
+      "kind": "transferable",
+      "name": "Wells Fargo Rewards",
+      "note": "Transfers need an Autograph card. Otherwise points are worth about a cent each.",
+      "owner": "wellsfargo",
+      "shortName": "Wells Fargo Rewards",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#0E5A3A",
+          "#16A34A",
+          "#86EFAC",
+          "#064E3B",
+          "#22C55E",
+          "#BBF7D0"
+        ],
+        "glyph": "dollarsign.circle.fill",
+        "motif": "coins"
+      },
+      "defaultCentsPerPoint": 1.0,
+      "id": "cash",
+      "kind": "cashBack",
+      "name": "Cash back",
+      "owner": "various",
+      "shortName": "Cash back",
+      "unitName": "cents"
+    },
+    {
+      "alliance": "starAlliance",
+      "art": {
+        "colors": [
+          "#002244",
+          "#0033A0",
+          "#6CACE4",
+          "#001A33",
+          "#1E5BC6",
+          "#B5D3F0"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.25,
+      "id": "united",
+      "kind": "airline",
+      "name": "United MileagePlus",
+      "owner": "United Airlines",
+      "shortName": "MileagePlus",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "oneworld",
+      "art": {
+        "colors": [
+          "#0078D2",
+          "#C30019",
+          "#9DA6AB",
+          "#36495A",
+          "#E2001A",
+          "#D0DAE0"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.5,
+      "id": "aa",
+      "kind": "airline",
+      "name": "American AAdvantage",
+      "owner": "American Airlines",
+      "shortName": "AAdvantage",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "skyTeam",
+      "art": {
+        "colors": [
+          "#003366",
+          "#C01933",
+          "#8A9BB0",
+          "#00172E",
+          "#E01933",
+          "#C5D2E0"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.15,
+      "id": "delta",
+      "kind": "airline",
+      "name": "Delta SkyMiles",
+      "owner": "Delta Air Lines",
+      "shortName": "SkyMiles",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "oneworld",
+      "art": {
+        "colors": [
+          "#01426A",
+          "#00A3E0",
+          "#48C9B0",
+          "#002A44",
+          "#5BC0BE",
+          "#B2EBF2"
+        ],
+        "glyph": "airplane",
+        "motif": "waves"
+      },
+      "defaultCentsPerPoint": 1.5,
+      "id": "atmos",
+      "kind": "airline",
+      "name": "Atmos Rewards (Alaska & Hawaiian)",
+      "owner": "Alaska Airlines",
+      "shortName": "Atmos",
+      "unitName": "miles"
+    },
+    {
+      "art": {
+        "colors": [
+          "#304CB2",
+          "#F9B612",
+          "#C8102E",
+          "#1E2F70",
+          "#FFD24D",
+          "#E8505B"
+        ],
+        "glyph": "heart.fill",
+        "motif": "sunrise"
+      },
+      "defaultCentsPerPoint": 1.35,
+      "id": "southwest",
+      "kind": "airline",
+      "name": "Southwest Rapid Rewards",
+      "owner": "Southwest Airlines",
+      "shortName": "Rapid Rewards",
+      "unitName": "miles"
+    },
+    {
+      "art": {
+        "colors": [
+          "#003876",
+          "#0033A0",
+          "#4FA3E0",
+          "#001E40",
+          "#2D6CDF",
+          "#A7D1F5"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.3,
+      "id": "jetblue",
+      "kind": "airline",
+      "name": "JetBlue TrueBlue",
+      "owner": "JetBlue",
+      "shortName": "TrueBlue",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "starAlliance",
+      "art": {
+        "colors": [
+          "#000000",
+          "#D22630",
+          "#5C5C5C",
+          "#2B2B2B",
+          "#F04E58",
+          "#B0B0B0"
+        ],
+        "glyph": "leaf.fill",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.5,
+      "id": "aeroplan",
+      "kind": "airline",
+      "name": "Air Canada Aeroplan",
+      "owner": "Air Canada",
+      "shortName": "Aeroplan",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "skyTeam",
+      "art": {
+        "colors": [
+          "#051039",
+          "#00A1DE",
+          "#E2001A",
+          "#0B1F5C",
+          "#4FC3F7",
+          "#F28B82"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.3,
+      "id": "flying-blue",
+      "kind": "airline",
+      "name": "Air France-KLM Flying Blue",
+      "owner": "Air France-KLM",
+      "shortName": "Flying Blue",
+      "unitName": "miles"
+    },
+    {
+      "art": {
+        "colors": [
+          "#6A0F2B",
+          "#E10A0A",
+          "#C7A6B4",
+          "#3D0718",
+          "#FF4D6D",
+          "#F3C1CF"
+        ],
+        "glyph": "airplane",
+        "motif": "sunrise"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "virgin-atlantic",
+      "kind": "airline",
+      "name": "Virgin Atlantic Flying Club",
+      "owner": "Virgin Atlantic",
+      "shortName": "Flying Club",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "oneworld",
+      "art": {
+        "colors": [
+          "#075AAA",
+          "#EB2226",
+          "#01295C",
+          "#2E7BD6",
+          "#F06263",
+          "#B3C9E6"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "avios-ba",
+      "kind": "airline",
+      "name": "British Airways Club (Avios)",
+      "owner": "British Airways",
+      "shortName": "BA Avios",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "oneworld",
+      "art": {
+        "colors": [
+          "#D7192D",
+          "#FFCC00",
+          "#8C0F1D",
+          "#F2545B",
+          "#FFE066",
+          "#5E0A13"
+        ],
+        "glyph": "airplane",
+        "motif": "sunrise"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "avios-iberia",
+      "kind": "airline",
+      "name": "Iberia Club (Avios)",
+      "owner": "Iberia",
+      "shortName": "Iberia Avios",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "oneworld",
+      "art": {
+        "colors": [
+          "#006272",
+          "#69B3A2",
+          "#004C59",
+          "#2E9C8E",
+          "#A8DCCF",
+          "#00343D"
+        ],
+        "glyph": "leaf.fill",
+        "motif": "waves"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "aer-lingus",
+      "kind": "airline",
+      "name": "Aer Lingus AerClub (Avios)",
+      "owner": "Aer Lingus",
+      "shortName": "AerClub",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "oneworld",
+      "art": {
+        "colors": [
+          "#006564",
+          "#00877E",
+          "#B3D7D3",
+          "#003F3E",
+          "#3FAFA7",
+          "#E0F2F1"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.3,
+      "id": "cathay",
+      "kind": "airline",
+      "name": "Cathay Pacific Asia Miles",
+      "owner": "Cathay Pacific",
+      "shortName": "Asia Miles",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "starAlliance",
+      "art": {
+        "colors": [
+          "#00266B",
+          "#F99F1C",
+          "#1A4C9C",
+          "#001A4D",
+          "#FFC266",
+          "#7A9CD9"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "singapore",
+      "kind": "airline",
+      "name": "Singapore Airlines KrisFlyer",
+      "owner": "Singapore Airlines",
+      "shortName": "KrisFlyer",
+      "unitName": "miles"
+    },
+    {
+      "art": {
+        "colors": [
+          "#D71921",
+          "#8C6E3F",
+          "#C9B37E",
+          "#7A0E13",
+          "#E8D5A8",
+          "#F2545B"
+        ],
+        "glyph": "airplane",
+        "motif": "sunrise"
+      },
+      "defaultCentsPerPoint": 1.1,
+      "id": "emirates",
+      "kind": "airline",
+      "name": "Emirates Skywards",
+      "owner": "Emirates",
+      "shortName": "Skywards",
+      "unitName": "miles"
+    },
+    {
+      "art": {
+        "colors": [
+          "#BD8B13",
+          "#5C4A2E",
+          "#E4C77B",
+          "#3A2E1C",
+          "#F3E2B3",
+          "#8F6B1A"
+        ],
+        "glyph": "airplane",
+        "motif": "sunrise"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "etihad",
+      "kind": "airline",
+      "name": "Etihad Guest",
+      "owner": "Etihad Airways",
+      "shortName": "Etihad Guest",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "oneworld",
+      "art": {
+        "colors": [
+          "#5C0632",
+          "#8D1B4A",
+          "#C9A3B5",
+          "#3B0420",
+          "#B04A75",
+          "#E7CFDA"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "qatar",
+      "kind": "airline",
+      "name": "Qatar Airways Privilege Club (Avios)",
+      "owner": "Qatar Airways",
+      "shortName": "Privilege Club",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "starAlliance",
+      "art": {
+        "colors": [
+          "#C70A0C",
+          "#232B38",
+          "#A9B1BC",
+          "#8A0708",
+          "#E84B4D",
+          "#5D6675"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "turkish",
+      "kind": "airline",
+      "name": "Turkish Airlines Miles&Smiles",
+      "owner": "Turkish Airlines",
+      "shortName": "Miles&Smiles",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "oneworld",
+      "art": {
+        "colors": [
+          "#E40000",
+          "#8B0000",
+          "#FF6B6B",
+          "#5C0000",
+          "#FFA3A3",
+          "#B30000"
+        ],
+        "glyph": "airplane",
+        "motif": "sunrise"
+      },
+      "defaultCentsPerPoint": 1.3,
+      "id": "qantas",
+      "kind": "airline",
+      "name": "Qantas Frequent Flyer",
+      "owner": "Qantas",
+      "shortName": "Qantas",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "starAlliance",
+      "art": {
+        "colors": [
+          "#13448F",
+          "#00A0E9",
+          "#7FB3E3",
+          "#0B2B5C",
+          "#4FC1F0",
+          "#C2DCF4"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.5,
+      "id": "ana",
+      "kind": "airline",
+      "name": "ANA Mileage Club",
+      "owner": "All Nippon Airways",
+      "shortName": "ANA",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "oneworld",
+      "art": {
+        "colors": [
+          "#CC0000",
+          "#E8E8E8",
+          "#7A0000",
+          "#FF4D4D",
+          "#FFFFFF",
+          "#B3B3B3"
+        ],
+        "glyph": "airplane",
+        "motif": "sunrise"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "jal",
+      "kind": "airline",
+      "name": "Japan Airlines Mileage Bank",
+      "owner": "Japan Airlines",
+      "shortName": "JAL",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "starAlliance",
+      "art": {
+        "colors": [
+          "#DA291C",
+          "#2B2B2B",
+          "#F28C82",
+          "#8A1A12",
+          "#5A5A5A",
+          "#FBD0CC"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "avianca",
+      "kind": "airline",
+      "name": "Avianca LifeMiles",
+      "owner": "Avianca",
+      "shortName": "LifeMiles",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "skyTeam",
+      "art": {
+        "colors": [
+          "#0B2343",
+          "#00A7E1",
+          "#5D7CA6",
+          "#051326",
+          "#5FCBF0",
+          "#AEC1DA"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.0,
+      "id": "aeromexico",
+      "kind": "airline",
+      "name": "Aeromexico Rewards",
+      "owner": "Aeromexico",
+      "shortName": "Aeromexico",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "starAlliance",
+      "art": {
+        "colors": [
+          "#00703C",
+          "#F7A800",
+          "#004D29",
+          "#3FA36B",
+          "#FFD166",
+          "#A8DCC0"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.3,
+      "id": "eva",
+      "kind": "airline",
+      "name": "EVA Air Infinity MileageLands",
+      "owner": "EVA Air",
+      "shortName": "EVA",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "starAlliance",
+      "art": {
+        "colors": [
+          "#5B0E7A",
+          "#C99A2E",
+          "#A45DBF",
+          "#360847",
+          "#E5C66B",
+          "#D9B8E6"
+        ],
+        "glyph": "airplane",
+        "motif": "sunrise"
+      },
+      "defaultCentsPerPoint": 1.2,
+      "id": "thai",
+      "kind": "airline",
+      "name": "Thai Airways Royal Orchid Plus",
+      "owner": "Thai Airways",
+      "shortName": "Royal Orchid",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "starAlliance",
+      "art": {
+        "colors": [
+          "#00A651",
+          "#ED1C24",
+          "#007A3D",
+          "#5CC98A",
+          "#F26B70",
+          "#004D26"
+        ],
+        "glyph": "airplane",
+        "motif": "waves"
+      },
+      "defaultCentsPerPoint": 1.2,
+      "id": "tap",
+      "kind": "airline",
+      "name": "TAP Miles&Go",
+      "owner": "TAP Air Portugal",
+      "shortName": "Miles&Go",
+      "unitName": "miles"
+    },
+    {
+      "art": {
+        "colors": [
+          "#FFE600",
+          "#1A1A1A",
+          "#FFF27A",
+          "#B3A100",
+          "#4D4D4D",
+          "#FFFBCC"
+        ],
+        "glyph": "airplane",
+        "motif": "sunrise"
+      },
+      "defaultCentsPerPoint": 0.8,
+      "id": "spirit",
+      "kind": "airline",
+      "name": "Spirit Free Spirit",
+      "owner": "Spirit Airlines",
+      "shortName": "Free Spirit",
+      "unitName": "miles"
+    },
+    {
+      "alliance": "oneworld",
+      "art": {
+        "colors": [
+          "#0B1560",
+          "#FFFFFF",
+          "#4A6FD1",
+          "#06093A",
+          "#8EA6EC",
+          "#D9E2FA"
+        ],
+        "glyph": "airplane",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "finnair",
+      "kind": "airline",
+      "name": "Finnair Plus (Avios)",
+      "owner": "Finnair",
+      "shortName": "Finnair Plus",
+      "unitName": "miles"
+    },
+    {
+      "art": {
+        "colors": [
+          "#E10A0A",
+          "#6A0F2B",
+          "#FF6B6B",
+          "#8A0505",
+          "#FFB3B3",
+          "#3D0718"
+        ],
+        "glyph": "heart.circle.fill",
+        "motif": "sunrise"
+      },
+      "defaultCentsPerPoint": 1.4,
+      "id": "virgin-red",
+      "kind": "airline",
+      "name": "Virgin Red",
+      "note": "Virgin Red and Virgin Atlantic Flying Club share one Virgin Points balance once linked.",
+      "owner": "Virgin",
+      "shortName": "Virgin Red",
+      "unitName": "miles"
+    },
+    {
+      "art": {
+        "colors": [
+          "#00537E",
+          "#0083B3",
+          "#9CC9E0",
+          "#002E47",
+          "#33A3CF",
+          "#D2E8F2"
+        ],
+        "glyph": "tram.fill",
+        "motif": "routes"
+      },
+      "defaultCentsPerPoint": 2.0,
+      "id": "amtrak",
+      "kind": "airline",
+      "name": "Amtrak Guest Rewards",
+      "note": "Rough default value. Set your own in Settings.",
+      "owner": "Amtrak",
+      "shortName": "Guest Rewards",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#1F2A44",
+          "#5B7FA6",
+          "#C9D6E3",
+          "#0F1626",
+          "#8FA9C4",
+          "#E8EEF4"
+        ],
+        "glyph": "building.2.fill",
+        "motif": "skyline"
+      },
+      "defaultCentsPerPoint": 1.7,
+      "id": "hyatt",
+      "kind": "hotel",
+      "name": "World of Hyatt",
+      "owner": "Hyatt",
+      "shortName": "Hyatt",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#1C1C1C",
+          "#B84C16",
+          "#8A8A8A",
+          "#000000",
+          "#E07A3F",
+          "#D4D4D4"
+        ],
+        "glyph": "building.2.fill",
+        "motif": "skyline"
+      },
+      "defaultCentsPerPoint": 0.8,
+      "id": "marriott",
+      "kind": "hotel",
+      "name": "Marriott Bonvoy",
+      "owner": "Marriott",
+      "shortName": "Bonvoy",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#104C97",
+          "#002F61",
+          "#6FA0D8",
+          "#001B38",
+          "#3B78C3",
+          "#B7D0EE"
+        ],
+        "glyph": "building.2.fill",
+        "motif": "skyline"
+      },
+      "defaultCentsPerPoint": 0.5,
+      "id": "hilton",
+      "kind": "hotel",
+      "name": "Hilton Honors",
+      "owner": "Hilton",
+      "shortName": "Hilton Honors",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#1D2B36",
+          "#F37021",
+          "#5B6B78",
+          "#0E161C",
+          "#FF9A5C",
+          "#AAB7C2"
+        ],
+        "glyph": "building.2.fill",
+        "motif": "skyline"
+      },
+      "defaultCentsPerPoint": 0.6,
+      "id": "ihg",
+      "kind": "hotel",
+      "name": "IHG One Rewards",
+      "owner": "IHG",
+      "shortName": "IHG",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#0067A0",
+          "#00A3E0",
+          "#003D5E",
+          "#4FC1F0",
+          "#99D9F2",
+          "#002438"
+        ],
+        "glyph": "building.fill",
+        "motif": "skyline"
+      },
+      "defaultCentsPerPoint": 0.9,
+      "id": "wyndham",
+      "kind": "hotel",
+      "name": "Wyndham Rewards",
+      "owner": "Wyndham",
+      "shortName": "Wyndham",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#003B71",
+          "#F5A800",
+          "#00264A",
+          "#3E75AD",
+          "#FFD166",
+          "#A7C4E0"
+        ],
+        "glyph": "building.fill",
+        "motif": "skyline"
+      },
+      "defaultCentsPerPoint": 0.6,
+      "id": "choice",
+      "kind": "hotel",
+      "name": "Choice Privileges",
+      "owner": "Choice Hotels",
+      "shortName": "Choice",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#050033",
+          "#1E1852",
+          "#B58F5A",
+          "#0B0726",
+          "#3A3378",
+          "#E3CDA6"
+        ],
+        "glyph": "building.columns.fill",
+        "motif": "skyline"
+      },
+      "defaultCentsPerPoint": 2.0,
+      "id": "accor",
+      "kind": "hotel",
+      "name": "ALL - Accor Live Limitless",
+      "note": "Points are worth a fixed amount when used at Accor hotels.",
+      "owner": "Accor",
+      "shortName": "Accor ALL",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#2B2B2B",
+          "#A6894F",
+          "#5C5C5C",
+          "#141414",
+          "#D1B880",
+          "#9E9E9E"
+        ],
+        "glyph": "building.fill",
+        "motif": "skyline"
+      },
+      "defaultCentsPerPoint": 0.5,
+      "id": "iprefer",
+      "kind": "hotel",
+      "name": "I Prefer (Preferred Hotels)",
+      "owner": "Preferred Hotels & Resorts",
+      "shortName": "I Prefer",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#1A1A1A",
+          "#B89B5E",
+          "#4D4D4D",
+          "#0A0A0A",
+          "#E2CD9C",
+          "#8C8C8C"
+        ],
+        "glyph": "crown.fill",
+        "motif": "skyline"
+      },
+      "defaultCentsPerPoint": 1.0,
+      "id": "lhw",
+      "kind": "hotel",
+      "name": "Leaders Club (Leading Hotels of the World)",
+      "note": "Rough default value. Set your own in Settings.",
+      "owner": "Leading Hotels of the World",
+      "shortName": "Leaders Club",
+      "unitName": "points"
+    },
+    {
+      "art": {
+        "colors": [
+          "#0D0D0D",
+          "#B08D57",
+          "#3A3A3A",
+          "#000000",
+          "#D9BC86",
+          "#7A7A7A"
+        ],
+        "glyph": "suit.spade.fill",
+        "motif": "skyline"
+      },
+      "defaultCentsPerPoint": 1.0,
+      "id": "mgm",
+      "kind": "hotel",
+      "name": "MGM Rewards",
+      "note": "Links with Marriott Bonvoy. Rough default value. Set your own in Settings.",
+      "owner": "MGM Resorts",
+      "shortName": "MGM Rewards",
+      "unitName": "points"
+    }
+  ],
+  "schemaVersion": 1,
+  "transfers": [
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "aer-lingus",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 5,
+      "ratioTo": 8,
+      "to": "aeromexico",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "aeroplan",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "ana",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avianca",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avios-ba",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 5,
+      "ratioTo": 4,
+      "to": "cathay",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "delta",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 5,
+      "ratioTo": 4,
+      "to": "emirates",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "flying-blue",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avios-iberia",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 5,
+      "ratioTo": 4,
+      "to": "jetblue",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "qantas",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "qatar",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "singapore",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "virgin-atlantic",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "choice",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 2,
+      "to": "hilton",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "marriott",
+      "verification": "researched"
+    },
+    {
+      "from": "amex-mr",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 4,
+      "ratioTo": 1,
+      "to": "lhw",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "aer-lingus",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "aeroplan",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "flying-blue",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "avios-ba",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "avios-iberia",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "jetblue",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "singapore",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "southwest",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "united",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "virgin-atlantic",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "ihg",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "marriott",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "note": "Sapphire Reserve keeps 1:1 to Hyatt.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve"
+      ],
+      "to": "hyatt",
+      "verification": "researched"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "minimum": 1000,
+      "note": "Unverified as of Oct 21, 2026: Chase announced 4:3 for Sapphire Preferred and some business cards (Sep 2026 notes); the Oct 2026 partner page shows 1:1 without card detail.",
+      "ratioFrom": 4,
+      "ratioTo": 3,
+      "requiresCardIDs": [
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "hyatt",
+      "verification": "unverified"
+    },
+    {
+      "from": "chase-ur",
+      "increment": 1000,
+      "minimum": 1000,
+      "note": "Unverified as of Oct 21, 2026: listed in the Sep 2026 notes but not on Chase's Oct 2026 partner page. Check the live transfer page first.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "chase-sapphire-reserve",
+        "chase-sapphire-preferred",
+        "chase-ink-preferred"
+      ],
+      "to": "wyndham",
+      "verification": "unverified"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "aa",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "avianca",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "cathay",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 5,
+      "ratioTo": 4,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "emirates",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "etihad",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "eva",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "flying-blue",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "jetblue",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "qantas",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "qatar",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "singapore",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "thai",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "turkish",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "virgin-atlantic",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "virgin-red",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 2,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "accor",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1.5,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "choice",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 2,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "iprefer",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "wyndham",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "lastVerified": "2026-08-22",
+      "minimum": 1000,
+      "note": "Ratio for Strata Elite or Premier. No-fee Citi cards get fewer partners at lower ratios.",
+      "ratioFrom": 5,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "lhw",
+      "verification": "researched"
+    },
+    {
+      "from": "citi-ty",
+      "increment": 1000,
+      "minimum": 1000,
+      "note": "Unverified as of Oct 21, 2026: on Citi's Oct 2026 partner list but not in the Sep 2026 notes, and the ratio isn't published. Check the live transfer page first.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "citi-strata-elite",
+        "citi-strata-premier"
+      ],
+      "to": "jal",
+      "verification": "unverified"
+    },
+    {
+      "from": "citi-ty",
+      "note": "Ratio for no-fee Citi cards without a Strata card.",
+      "ratioFrom": 10,
+      "ratioTo": 6,
+      "to": "jetblue",
+      "verification": "unverified"
+    },
+    {
+      "from": "citi-ty",
+      "note": "Ratio for no-fee Citi cards without a Strata card.",
+      "ratioFrom": 10,
+      "ratioTo": 8,
+      "to": "wyndham",
+      "verification": "unverified"
+    },
+    {
+      "from": "citi-ty",
+      "note": "Ratio for no-fee Citi cards without a Strata card.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "choice",
+      "verification": "unverified"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "aer-lingus",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "aeroplan",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "atmos",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avianca",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avios-ba",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "cathay",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "emirates",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "etihad",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "flying-blue",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "hilton",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avios-iberia",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "ihg",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "jal",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "jetblue",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "marriott",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "qatar",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "southwest",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "tap",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "turkish",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "united",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "virgin-atlantic",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "virgin-red",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "wyndham",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "ratioFrom": 3,
+      "ratioTo": 2,
+      "to": "accor",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "note": "1:1 on Oct 21, 2026.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "scheduledChange": {
+        "effectiveOn": "2027-01-01",
+        "note": "Reported change to 4:3 from Jan 1, 2027. Check Bilt before transferring.",
+        "ratioFrom": 4,
+        "ratioTo": 3,
+        "verification": "unverified"
+      },
+      "to": "hyatt",
+      "verification": "researched"
+    },
+    {
+      "from": "bilt",
+      "note": "Unverified as of Oct 21, 2026: on Bilt's Oct 2026 list but missing from its Sep 2026 support page. Check the live transfer page first.",
+      "ratioFrom": 1,
+      "ratioTo": 2,
+      "to": "iprefer",
+      "verification": "unverified"
+    },
+    {
+      "from": "bilt",
+      "note": "Unverified as of Oct 21, 2026: on Bilt's Oct 2026 list only; not in the Sep 2026 notes. Check the live transfer page first.",
+      "ratioFrom": 2,
+      "ratioTo": 1,
+      "to": "amtrak",
+      "verification": "unverified"
+    },
+    {
+      "from": "bilt",
+      "note": "Unverified as of Oct 21, 2026: in the Sep 2026 notes but not on Bilt's Oct 2026 list. Check the live transfer page first.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "spirit",
+      "verification": "unverified"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "aer-lingus",
+      "verification": "researched"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "avianca",
+      "verification": "researched"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "avios-ba",
+      "verification": "researched"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "cathay",
+      "verification": "researched"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "flying-blue",
+      "verification": "researched"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "avios-iberia",
+      "verification": "researched"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "jetblue",
+      "verification": "researched"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "virgin-atlantic",
+      "verification": "researched"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "virgin-red",
+      "verification": "researched"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 2,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "choice",
+      "verification": "researched"
+    },
+    {
+      "from": "wf-rewards",
+      "increment": 1000,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 2,
+      "requiresCardIDs": [
+        "wf-autograph",
+        "wf-autograph-journey"
+      ],
+      "to": "wyndham",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "aeromexico",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "aeroplan",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "avianca",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "avios-ba",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "cathay",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "etihad",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "finnair",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "flying-blue",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "qantas",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "qatar",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "singapore",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "tap",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "turkish",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "virgin-red",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "choice",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "wyndham",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 2,
+      "ratioTo": 1,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "accor",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 4,
+      "ratioTo": 3,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "emirates",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 4,
+      "ratioTo": 3,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "eva",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 4,
+      "ratioTo": 3,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "jal",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 5,
+      "ratioTo": 3,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "jetblue",
+      "verification": "researched"
+    },
+    {
+      "from": "capitalone-miles",
+      "increment": 100,
+      "lastVerified": "2026-10-21",
+      "minimum": 1000,
+      "ratioFrom": 1,
+      "ratioTo": 2,
+      "requiresCardIDs": [
+        "capitalone-venture-x",
+        "capitalone-venture"
+      ],
+      "to": "iprefer",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "aa",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "aer-lingus",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "aeromexico",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "aeroplan",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "ana",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "atmos",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "avianca",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "avios-ba",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "cathay",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "delta",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "emirates",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "etihad",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "flying-blue",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "avios-iberia",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "jal",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "qantas",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "qatar",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "singapore",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "southwest",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "tap",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "thai",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "turkish",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "united",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "minimum": 3000,
+      "note": "Minimums, daily caps and airline-specific bonuses apply. Most airlines add 5,000 miles per 60,000 points; United's bonus differs, and American, Delta and Avianca get no standard bonus.",
+      "ratioFrom": 3,
+      "ratioTo": 1,
+      "to": "virgin-atlantic",
+      "verification": "researched"
+    },
+    {
+      "from": "united",
+      "lastVerified": "2026-10-21",
+      "note": "United Premier members only, with an annual cap.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "marriott",
+      "verification": "researched"
+    },
+    {
+      "from": "accor",
+      "lastVerified": "2026-10-21",
+      "minimum": 2000,
+      "note": "Minimum 2,000 points. Doesn't work the other way.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "flying-blue",
+      "verification": "researched"
+    },
+    {
+      "from": "mgm",
+      "lastVerified": "2026-10-21",
+      "note": "Linked accounts. Minimums and caps apply, and round trips lose value.",
+      "ratioFrom": 10,
+      "ratioTo": 8,
+      "to": "marriott",
+      "verification": "researched"
+    },
+    {
+      "from": "marriott",
+      "lastVerified": "2026-10-21",
+      "note": "Linked accounts. Minimums and caps apply, and round trips lose value.",
+      "ratioFrom": 10,
+      "ratioTo": 8,
+      "to": "mgm",
+      "verification": "researched"
+    },
+    {
+      "from": "avios-ba",
+      "lastVerified": "2026-10-21",
+      "note": "Avios move through British Airways once accounts are linked and names match.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "aer-lingus",
+      "verification": "researched"
+    },
+    {
+      "from": "aer-lingus",
+      "lastVerified": "2026-10-21",
+      "note": "Avios move through British Airways once accounts are linked and names match.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avios-ba",
+      "verification": "researched"
+    },
+    {
+      "from": "avios-ba",
+      "lastVerified": "2026-10-21",
+      "note": "Avios move through British Airways once accounts are linked and names match.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avios-iberia",
+      "verification": "researched"
+    },
+    {
+      "from": "avios-iberia",
+      "lastVerified": "2026-10-21",
+      "note": "Avios move through British Airways once accounts are linked and names match.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avios-ba",
+      "verification": "researched"
+    },
+    {
+      "from": "avios-ba",
+      "lastVerified": "2026-10-21",
+      "note": "Avios move through British Airways once accounts are linked and names match.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "qatar",
+      "verification": "researched"
+    },
+    {
+      "from": "qatar",
+      "lastVerified": "2026-10-21",
+      "note": "Avios move through British Airways once accounts are linked and names match.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avios-ba",
+      "verification": "researched"
+    },
+    {
+      "from": "avios-ba",
+      "lastVerified": "2026-10-21",
+      "note": "Avios move through British Airways once accounts are linked and names match.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "finnair",
+      "verification": "researched"
+    },
+    {
+      "from": "finnair",
+      "lastVerified": "2026-10-21",
+      "note": "Avios move through British Airways once accounts are linked and names match.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "avios-ba",
+      "verification": "researched"
+    },
+    {
+      "from": "virgin-red",
+      "lastVerified": "2026-10-21",
+      "note": "One shared Virgin Points balance once the accounts are linked.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "virgin-atlantic",
+      "verification": "researched"
+    },
+    {
+      "from": "virgin-atlantic",
+      "lastVerified": "2026-10-21",
+      "note": "One shared Virgin Points balance once the accounts are linked.",
+      "ratioFrom": 1,
+      "ratioTo": 1,
+      "to": "virgin-red",
+      "verification": "researched"
+    }
+  ],
+  "version": "2026.11.2"
+}
