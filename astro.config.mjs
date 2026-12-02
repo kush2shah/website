@@ -1,10 +1,11 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import externalLinks from './integrations/external-links.mjs';
 
 export default defineConfig({
     site: 'https://kushs.org',
     // Legal pages are redirects to Notion, so they stay out of the sitemap.
-    integrations: [sitemap({ filter: (page) => !/\/(privacy-policy|terms)\/$/.test(page) })],
+    integrations: [sitemap({ filter: (page) => !/\/(privacy-policy|terms)\/$/.test(page) }), externalLinks()],
     // GitHub Pages is static, so these become small HTML pages with a meta refresh.
     redirects: {
         // Short links that live on in bios, App Store listings and old shares.

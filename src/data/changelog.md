@@ -1,3 +1,7 @@
+## November 2026
+
+- Open outbound links in a new tab, including short links and project legal pages that redirect off-site; keep site navigation in the same tab
+
 ## October 2026
 
 - Keep Friends available by direct link, off the main navigation; align its tools and rewards map with the site’s light and dark design
